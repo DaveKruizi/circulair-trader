@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:38:44.198346",
+  "generated_at": "2026-11-28T23:02:06.806199",
   "positions": [
     {
       "id": 22,
@@ -32,11 +32,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-06-07 09:41:44",
       "set_name": "Ferrari F40",
-      "current_p50": 204.25,
-      "effective_price": 183.83,
-      "market_value": 183.83,
-      "unrealized_pnl": 83.83,
-      "unrealized_pnl_pct": 83.8,
+      "current_p50": 205.5,
+      "effective_price": 184.95,
+      "market_value": 184.95,
+      "unrealized_pnl": 84.95,
+      "unrealized_pnl_pct": 84.9,
       "invested": 100.0
     },
     {
@@ -70,11 +70,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-06-05 19:52:35",
       "set_name": "James Bond Aston Martin DB5",
-      "current_p50": 132.5,
-      "effective_price": 119.25,
-      "market_value": 119.25,
-      "unrealized_pnl": 61.36,
-      "unrealized_pnl_pct": 106.0,
+      "current_p50": 135.0,
+      "effective_price": 121.5,
+      "market_value": 121.5,
+      "unrealized_pnl": 63.61,
+      "unrealized_pnl_pct": 109.9,
       "invested": 57.89
     },
     {
@@ -89,11 +89,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-20 07:32:40",
       "set_name": "Porsche 911",
-      "current_p50": 143.75,
-      "effective_price": 129.38,
-      "market_value": 129.38,
-      "unrealized_pnl": 22.99,
-      "unrealized_pnl_pct": 21.6,
+      "current_p50": 145.0,
+      "effective_price": 130.5,
+      "market_value": 130.5,
+      "unrealized_pnl": 24.11,
+      "unrealized_pnl_pct": 22.7,
       "invested": 106.39
     },
     {
@@ -260,11 +260,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-10 10:17:15",
       "set_name": "Porsche 911",
-      "current_p50": 143.75,
-      "effective_price": 129.38,
-      "market_value": 129.38,
-      "unrealized_pnl": 42.49,
-      "unrealized_pnl_pct": 48.9,
+      "current_p50": 145.0,
+      "effective_price": 130.5,
+      "market_value": 130.5,
+      "unrealized_pnl": 43.61,
+      "unrealized_pnl_pct": 50.2,
       "invested": 86.89
     },
     {
@@ -279,11 +279,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-10 10:15:40",
       "set_name": "Porsche 911",
-      "current_p50": 143.75,
-      "effective_price": 129.38,
-      "market_value": 129.38,
-      "unrealized_pnl": 24.99,
-      "unrealized_pnl_pct": 23.9,
+      "current_p50": 145.0,
+      "effective_price": 130.5,
+      "market_value": 130.5,
+      "unrealized_pnl": 26.11,
+      "unrealized_pnl_pct": 25.0,
       "invested": 104.39
     },
     {
@@ -298,11 +298,11 @@
       "notes": "Winkel",
       "created_at": "2026-04-10 10:19:28",
       "set_name": "Lamborghini Countach 5000 QV",
-      "current_p50": 161.12,
-      "effective_price": 145.01,
-      "market_value": 145.01,
-      "unrealized_pnl": 10.02,
-      "unrealized_pnl_pct": 7.4,
+      "current_p50": 159.0,
+      "effective_price": 143.1,
+      "market_value": 143.1,
+      "unrealized_pnl": 8.11,
+      "unrealized_pnl_pct": 6.0,
       "invested": 134.99
     },
     {
@@ -317,11 +317,11 @@
       "notes": "Winkel",
       "created_at": "2026-04-10 10:19:51",
       "set_name": "Lamborghini Countach 5000 QV",
-      "current_p50": 161.12,
-      "effective_price": 145.01,
-      "market_value": 145.01,
-      "unrealized_pnl": 10.02,
-      "unrealized_pnl_pct": 7.4,
+      "current_p50": 159.0,
+      "effective_price": 143.1,
+      "market_value": 143.1,
+      "unrealized_pnl": 8.11,
+      "unrealized_pnl_pct": 6.0,
       "invested": 134.99
     },
     {
@@ -355,21 +355,21 @@
       "notes": "",
       "created_at": "2026-04-11 10:19:17",
       "set_name": "Porsche 911",
-      "current_p50": 105.0,
-      "effective_price": 94.5,
-      "market_value": 94.5,
-      "unrealized_pnl": 48.55,
-      "unrealized_pnl_pct": 105.7,
+      "current_p50": 107.5,
+      "effective_price": 96.75,
+      "market_value": 96.75,
+      "unrealized_pnl": 50.8,
+      "unrealized_pnl_pct": 110.6,
       "invested": 45.95
     }
   ],
   "summary": {
     "total_invested": 1979.11,
-    "total_market_value": 2618.1,
-    "unrealized_pnl": 638.99,
-    "unrealized_pnl_pct": 32.3,
+    "total_market_value": 2623.26,
+    "unrealized_pnl": 644.15,
+    "unrealized_pnl_pct": 32.5,
     "realized_pnl": 0.0,
-    "unrealized_pnl_12m": 638.99,
-    "unrealized_pnl_12m_pct": 32.3
+    "unrealized_pnl_12m": 644.15,
+    "unrealized_pnl_12m_pct": 32.5
   }
 }
