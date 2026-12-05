@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:50:46.728907",
+  "generated_at": "2026-12-05T23:29:45.351898",
   "positions": [
     {
       "id": 22,
@@ -13,11 +13,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-06-07 09:18:53",
       "set_name": "MINI Cooper",
-      "current_p50": 129.75,
-      "effective_price": 116.78,
-      "market_value": 116.78,
-      "unrealized_pnl": 66.78,
-      "unrealized_pnl_pct": 133.6,
+      "current_p50": 126.0,
+      "effective_price": 113.4,
+      "market_value": 113.4,
+      "unrealized_pnl": 63.4,
+      "unrealized_pnl_pct": 126.8,
       "invested": 50.0
     },
     {
@@ -32,11 +32,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-06-07 09:41:44",
       "set_name": "Ferrari F40",
-      "current_p50": 208.0,
-      "effective_price": 187.2,
-      "market_value": 187.2,
-      "unrealized_pnl": 87.2,
-      "unrealized_pnl_pct": 87.2,
+      "current_p50": 206.75,
+      "effective_price": 186.08,
+      "market_value": 186.08,
+      "unrealized_pnl": 86.08,
+      "unrealized_pnl_pct": 86.1,
       "invested": 100.0
     },
     {
@@ -146,11 +146,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-16 12:26:28",
       "set_name": "Heavy-Duty Tow Truck",
-      "current_p50": 211.0,
-      "effective_price": 189.9,
-      "market_value": 189.9,
-      "unrealized_pnl": 41.01,
-      "unrealized_pnl_pct": 27.5,
+      "current_p50": 212.0,
+      "effective_price": 190.8,
+      "market_value": 190.8,
+      "unrealized_pnl": 41.91,
+      "unrealized_pnl_pct": 28.1,
       "invested": 148.89
     },
     {
@@ -184,11 +184,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-12 18:23:59",
       "set_name": "Volkswagen T2 Camper Van",
-      "current_p50": 135.0,
-      "effective_price": 121.5,
-      "market_value": 121.5,
-      "unrealized_pnl": 42.11,
-      "unrealized_pnl_pct": 53.0,
+      "current_p50": 136.25,
+      "effective_price": 122.62,
+      "market_value": 122.62,
+      "unrealized_pnl": 43.23,
+      "unrealized_pnl_pct": 54.5,
       "invested": 79.39
     },
     {
@@ -355,21 +355,21 @@
       "notes": "",
       "created_at": "2026-04-11 10:19:17",
       "set_name": "Porsche 911",
-      "current_p50": 98.75,
-      "effective_price": 88.88,
-      "market_value": 88.88,
-      "unrealized_pnl": 42.93,
-      "unrealized_pnl_pct": 93.4,
+      "current_p50": 100.0,
+      "effective_price": 90.0,
+      "market_value": 90.0,
+      "unrealized_pnl": 44.05,
+      "unrealized_pnl_pct": 95.9,
       "invested": 45.95
     }
   ],
   "summary": {
     "total_invested": 1979.11,
-    "total_market_value": 2620.54,
-    "unrealized_pnl": 641.43,
-    "unrealized_pnl_pct": 32.4,
+    "total_market_value": 2619.18,
+    "unrealized_pnl": 640.07,
+    "unrealized_pnl_pct": 32.3,
     "realized_pnl": 0.0,
-    "unrealized_pnl_12m": 641.43,
-    "unrealized_pnl_12m_pct": 32.4
+    "unrealized_pnl_12m": 640.07,
+    "unrealized_pnl_12m_pct": 32.3
   }
 }
