@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:08:06.761550",
+  "generated_at": "2026-12-05T14:50:15.528265",
   "positions": [
     {
       "id": 22,
@@ -70,11 +70,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-06-05 19:52:35",
       "set_name": "James Bond Aston Martin DB5",
-      "current_p50": 137.5,
-      "effective_price": 123.75,
-      "market_value": 123.75,
-      "unrealized_pnl": 65.86,
-      "unrealized_pnl_pct": 113.8,
+      "current_p50": 133.75,
+      "effective_price": 120.38,
+      "market_value": 120.38,
+      "unrealized_pnl": 62.49,
+      "unrealized_pnl_pct": 107.9,
       "invested": 57.89
     },
     {
@@ -184,11 +184,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-12 18:23:59",
       "set_name": "Volkswagen T2 Camper Van",
-      "current_p50": 136.25,
-      "effective_price": 122.62,
-      "market_value": 122.62,
-      "unrealized_pnl": 43.23,
-      "unrealized_pnl_pct": 54.5,
+      "current_p50": 135.0,
+      "effective_price": 121.5,
+      "market_value": 121.5,
+      "unrealized_pnl": 42.11,
+      "unrealized_pnl_pct": 53.0,
       "invested": 79.39
     },
     {
@@ -355,21 +355,21 @@
       "notes": "",
       "created_at": "2026-04-11 10:19:17",
       "set_name": "Porsche 911",
-      "current_p50": 100.0,
-      "effective_price": 90.0,
-      "market_value": 90.0,
-      "unrealized_pnl": 44.05,
-      "unrealized_pnl_pct": 95.9,
+      "current_p50": 98.75,
+      "effective_price": 88.88,
+      "market_value": 88.88,
+      "unrealized_pnl": 42.93,
+      "unrealized_pnl_pct": 93.4,
       "invested": 45.95
     }
   ],
   "summary": {
     "total_invested": 1979.11,
-    "total_market_value": 2626.15,
-    "unrealized_pnl": 647.04,
-    "unrealized_pnl_pct": 32.7,
+    "total_market_value": 2620.54,
+    "unrealized_pnl": 641.43,
+    "unrealized_pnl_pct": 32.4,
     "realized_pnl": 0.0,
-    "unrealized_pnl_12m": 647.04,
-    "unrealized_pnl_12m_pct": 32.7
+    "unrealized_pnl_12m": 641.43,
+    "unrealized_pnl_12m_pct": 32.4
   }
 }
