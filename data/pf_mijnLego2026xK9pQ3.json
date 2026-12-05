@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:28:04.296238",
+  "generated_at": "2026-12-05T00:07:38.643155",
   "positions": [
     {
       "id": 22,
@@ -51,11 +51,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-06-05 19:52:00",
       "set_name": "Volkswagen T1 Camper Van",
-      "current_p50": 105.0,
-      "effective_price": 94.5,
-      "market_value": 94.5,
-      "unrealized_pnl": 35.51,
-      "unrealized_pnl_pct": 60.2,
+      "current_p50": 107.5,
+      "effective_price": 96.75,
+      "market_value": 96.75,
+      "unrealized_pnl": 37.76,
+      "unrealized_pnl_pct": 64.0,
       "invested": 58.99
     },
     {
@@ -70,11 +70,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-06-05 19:52:35",
       "set_name": "James Bond Aston Martin DB5",
-      "current_p50": 133.75,
-      "effective_price": 120.38,
-      "market_value": 120.38,
-      "unrealized_pnl": 62.49,
-      "unrealized_pnl_pct": 107.9,
+      "current_p50": 137.5,
+      "effective_price": 123.75,
+      "market_value": 123.75,
+      "unrealized_pnl": 65.86,
+      "unrealized_pnl_pct": 113.8,
       "invested": 57.89
     },
     {
@@ -146,11 +146,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-16 12:26:28",
       "set_name": "Heavy-Duty Tow Truck",
-      "current_p50": 212.25,
-      "effective_price": 191.03,
-      "market_value": 191.03,
-      "unrealized_pnl": 42.14,
-      "unrealized_pnl_pct": 28.3,
+      "current_p50": 211.0,
+      "effective_price": 189.9,
+      "market_value": 189.9,
+      "unrealized_pnl": 41.01,
+      "unrealized_pnl_pct": 27.5,
       "invested": 148.89
     },
     {
@@ -184,11 +184,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-12 18:23:59",
       "set_name": "Volkswagen T2 Camper Van",
-      "current_p50": 137.5,
-      "effective_price": 123.75,
-      "market_value": 123.75,
-      "unrealized_pnl": 44.36,
-      "unrealized_pnl_pct": 55.9,
+      "current_p50": 136.25,
+      "effective_price": 122.62,
+      "market_value": 122.62,
+      "unrealized_pnl": 43.23,
+      "unrealized_pnl_pct": 54.5,
       "invested": 79.39
     },
     {
@@ -203,11 +203,11 @@
       "notes": "Winkel",
       "created_at": "2026-04-10 10:20:17",
       "set_name": "Back to the Future Time Machine",
-      "current_p50": 172.47,
-      "effective_price": 155.22,
-      "market_value": 155.22,
-      "unrealized_pnl": -0.77,
-      "unrealized_pnl_pct": -0.5,
+      "current_p50": 171.22,
+      "effective_price": 154.1,
+      "market_value": 154.1,
+      "unrealized_pnl": -1.89,
+      "unrealized_pnl_pct": -1.2,
       "invested": 155.99
     },
     {
@@ -355,21 +355,21 @@
       "notes": "",
       "created_at": "2026-04-11 10:19:17",
       "set_name": "Porsche 911",
-      "current_p50": 96.25,
-      "effective_price": 86.62,
-      "market_value": 86.62,
-      "unrealized_pnl": 40.67,
-      "unrealized_pnl_pct": 88.5,
+      "current_p50": 100.0,
+      "effective_price": 90.0,
+      "market_value": 90.0,
+      "unrealized_pnl": 44.05,
+      "unrealized_pnl_pct": 95.9,
       "invested": 45.95
     }
   ],
   "summary": {
     "total_invested": 1979.11,
-    "total_market_value": 2620.53,
-    "unrealized_pnl": 641.42,
-    "unrealized_pnl_pct": 32.4,
+    "total_market_value": 2626.15,
+    "unrealized_pnl": 647.04,
+    "unrealized_pnl_pct": 32.7,
     "realized_pnl": 0.0,
-    "unrealized_pnl_12m": 641.42,
-    "unrealized_pnl_12m_pct": 32.4
+    "unrealized_pnl_12m": 647.04,
+    "unrealized_pnl_12m_pct": 32.7
   }
 }
