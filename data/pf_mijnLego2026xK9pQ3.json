@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:10:46.709085",
+  "generated_at": "2026-12-10T21:24:27.179856",
   "positions": [
     {
       "id": 22,
@@ -13,11 +13,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-06-07 09:18:53",
       "set_name": "MINI Cooper",
-      "current_p50": 127.25,
-      "effective_price": 114.53,
-      "market_value": 114.53,
-      "unrealized_pnl": 64.53,
-      "unrealized_pnl_pct": 129.1,
+      "current_p50": 132.25,
+      "effective_price": 119.03,
+      "market_value": 119.03,
+      "unrealized_pnl": 69.03,
+      "unrealized_pnl_pct": 138.1,
       "invested": 50.0
     },
     {
@@ -51,11 +51,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-06-05 19:52:00",
       "set_name": "Volkswagen T1 Camper Van",
-      "current_p50": 106.25,
-      "effective_price": 95.62,
-      "market_value": 95.62,
-      "unrealized_pnl": 36.63,
-      "unrealized_pnl_pct": 62.1,
+      "current_p50": 105.0,
+      "effective_price": 94.5,
+      "market_value": 94.5,
+      "unrealized_pnl": 35.51,
+      "unrealized_pnl_pct": 60.2,
       "invested": 58.99
     },
     {
@@ -89,11 +89,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-20 07:32:40",
       "set_name": "Porsche 911",
-      "current_p50": 153.75,
-      "effective_price": 138.38,
-      "market_value": 138.38,
-      "unrealized_pnl": 31.99,
-      "unrealized_pnl_pct": 30.1,
+      "current_p50": 152.5,
+      "effective_price": 137.25,
+      "market_value": 137.25,
+      "unrealized_pnl": 30.86,
+      "unrealized_pnl_pct": 29.0,
       "invested": 106.39
     },
     {
@@ -165,11 +165,11 @@
       "notes": "Vinted",
       "created_at": "2026-04-11 19:31:09",
       "set_name": "MINI Cooper",
-      "current_p50": 208.25,
-      "effective_price": 187.43,
-      "market_value": 187.43,
-      "unrealized_pnl": 23.12,
-      "unrealized_pnl_pct": 14.1,
+      "current_p50": 207.0,
+      "effective_price": 186.3,
+      "market_value": 186.3,
+      "unrealized_pnl": 21.99,
+      "unrealized_pnl_pct": 13.4,
       "invested": 164.31
     },
     {
@@ -184,11 +184,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-12 18:23:59",
       "set_name": "Volkswagen T2 Camper Van",
-      "current_p50": 141.25,
-      "effective_price": 127.12,
-      "market_value": 127.12,
-      "unrealized_pnl": 47.73,
-      "unrealized_pnl_pct": 60.1,
+      "current_p50": 145.0,
+      "effective_price": 130.5,
+      "market_value": 130.5,
+      "unrealized_pnl": 51.11,
+      "unrealized_pnl_pct": 64.4,
       "invested": 79.39
     },
     {
@@ -260,11 +260,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-10 10:17:15",
       "set_name": "Porsche 911",
-      "current_p50": 153.75,
-      "effective_price": 138.38,
-      "market_value": 138.38,
-      "unrealized_pnl": 51.49,
-      "unrealized_pnl_pct": 59.3,
+      "current_p50": 152.5,
+      "effective_price": 137.25,
+      "market_value": 137.25,
+      "unrealized_pnl": 50.36,
+      "unrealized_pnl_pct": 58.0,
       "invested": 86.89
     },
     {
@@ -279,11 +279,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-10 10:15:40",
       "set_name": "Porsche 911",
-      "current_p50": 153.75,
-      "effective_price": 138.38,
-      "market_value": 138.38,
-      "unrealized_pnl": 33.99,
-      "unrealized_pnl_pct": 32.6,
+      "current_p50": 152.5,
+      "effective_price": 137.25,
+      "market_value": 137.25,
+      "unrealized_pnl": 32.86,
+      "unrealized_pnl_pct": 31.5,
       "invested": 104.39
     },
     {
@@ -336,11 +336,11 @@
       "notes": "Winkel",
       "created_at": "2026-04-10 12:21:32",
       "set_name": "Shelby Cobra 427 S/C",
-      "current_p50": 139.97,
-      "effective_price": 125.97,
-      "market_value": 125.97,
-      "unrealized_pnl": 5.98,
-      "unrealized_pnl_pct": 5.0,
+      "current_p50": 142.47,
+      "effective_price": 128.22,
+      "market_value": 128.22,
+      "unrealized_pnl": 8.23,
+      "unrealized_pnl_pct": 6.9,
       "invested": 119.99
     },
     {
@@ -355,21 +355,21 @@
       "notes": "",
       "created_at": "2026-04-11 10:19:17",
       "set_name": "Porsche 911",
-      "current_p50": 98.5,
-      "effective_price": 88.65,
-      "market_value": 88.65,
-      "unrealized_pnl": 42.7,
-      "unrealized_pnl_pct": 92.9,
+      "current_p50": 97.5,
+      "effective_price": 87.75,
+      "market_value": 87.75,
+      "unrealized_pnl": 41.8,
+      "unrealized_pnl_pct": 91.0,
       "invested": 45.95
     }
   ],
   "summary": {
     "total_invested": 1979.11,
-    "total_market_value": 2615.36,
-    "unrealized_pnl": 636.25,
-    "unrealized_pnl_pct": 32.1,
+    "total_market_value": 2618.95,
+    "unrealized_pnl": 639.84,
+    "unrealized_pnl_pct": 32.3,
     "realized_pnl": 0.0,
-    "unrealized_pnl_12m": 636.25,
-    "unrealized_pnl_12m_pct": 32.1
+    "unrealized_pnl_12m": 639.84,
+    "unrealized_pnl_12m_pct": 32.3
   }
 }
