@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:25:04.023869",
+  "generated_at": "2026-12-11T08:44:44.150473",
   "positions": [
     {
       "id": 22,
@@ -13,11 +13,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-06-07 09:18:53",
       "set_name": "MINI Cooper",
-      "current_p50": 132.25,
-      "effective_price": 119.03,
-      "market_value": 119.03,
-      "unrealized_pnl": 69.03,
-      "unrealized_pnl_pct": 138.1,
+      "current_p50": 131.0,
+      "effective_price": 117.9,
+      "market_value": 117.9,
+      "unrealized_pnl": 67.9,
+      "unrealized_pnl_pct": 135.8,
       "invested": 50.0
     },
     {
@@ -32,11 +32,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-06-07 09:41:44",
       "set_name": "Ferrari F40",
-      "current_p50": 198.0,
-      "effective_price": 178.2,
-      "market_value": 178.2,
-      "unrealized_pnl": 78.2,
-      "unrealized_pnl_pct": 78.2,
+      "current_p50": 195.5,
+      "effective_price": 175.95,
+      "market_value": 175.95,
+      "unrealized_pnl": 75.95,
+      "unrealized_pnl_pct": 75.9,
       "invested": 100.0
     },
     {
@@ -165,11 +165,11 @@
       "notes": "Vinted",
       "created_at": "2026-04-11 19:31:09",
       "set_name": "MINI Cooper",
-      "current_p50": 207.0,
-      "effective_price": 186.3,
-      "market_value": 186.3,
-      "unrealized_pnl": 21.99,
-      "unrealized_pnl_pct": 13.4,
+      "current_p50": 208.25,
+      "effective_price": 187.43,
+      "market_value": 187.43,
+      "unrealized_pnl": 23.12,
+      "unrealized_pnl_pct": 14.1,
       "invested": 164.31
     },
     {
@@ -365,11 +365,11 @@
   ],
   "summary": {
     "total_invested": 1979.11,
-    "total_market_value": 2618.95,
-    "unrealized_pnl": 639.84,
-    "unrealized_pnl_pct": 32.3,
+    "total_market_value": 2616.7,
+    "unrealized_pnl": 637.59,
+    "unrealized_pnl_pct": 32.2,
     "realized_pnl": 0.0,
-    "unrealized_pnl_12m": 639.84,
-    "unrealized_pnl_12m_pct": 32.3
+    "unrealized_pnl_12m": 637.59,
+    "unrealized_pnl_12m_pct": 32.2
   }
 }
