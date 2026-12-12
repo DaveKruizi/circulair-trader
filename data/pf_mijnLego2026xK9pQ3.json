@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:28:20.283122",
+  "generated_at": "2026-12-12T09:02:02.088021",
   "positions": [
     {
       "id": 22,
@@ -165,11 +165,11 @@
       "notes": "Vinted",
       "created_at": "2026-04-11 19:31:09",
       "set_name": "MINI Cooper",
-      "current_p50": 208.25,
-      "effective_price": 187.43,
-      "market_value": 187.43,
-      "unrealized_pnl": 23.12,
-      "unrealized_pnl_pct": 14.1,
+      "current_p50": 207.0,
+      "effective_price": 186.3,
+      "market_value": 186.3,
+      "unrealized_pnl": 21.99,
+      "unrealized_pnl_pct": 13.4,
       "invested": 164.31
     },
     {
@@ -203,11 +203,11 @@
       "notes": "Winkel",
       "created_at": "2026-04-10 10:20:17",
       "set_name": "Back to the Future Time Machine",
-      "current_p50": 172.47,
-      "effective_price": 155.22,
-      "market_value": 155.22,
-      "unrealized_pnl": -0.77,
-      "unrealized_pnl_pct": -0.5,
+      "current_p50": 171.22,
+      "effective_price": 154.1,
+      "market_value": 154.1,
+      "unrealized_pnl": -1.89,
+      "unrealized_pnl_pct": -1.2,
       "invested": 155.99
     },
     {
@@ -365,11 +365,11 @@
   ],
   "summary": {
     "total_invested": 1979.11,
-    "total_market_value": 2616.47,
-    "unrealized_pnl": 637.36,
-    "unrealized_pnl_pct": 32.2,
+    "total_market_value": 2614.22,
+    "unrealized_pnl": 635.11,
+    "unrealized_pnl_pct": 32.1,
     "realized_pnl": 0.0,
-    "unrealized_pnl_12m": 637.36,
-    "unrealized_pnl_12m_pct": 32.2
+    "unrealized_pnl_12m": 635.11,
+    "unrealized_pnl_12m_pct": 32.1
   }
 }
