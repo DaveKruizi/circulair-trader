@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T07:07:15.080627",
+  "generated_at": "2026-12-13T20:26:04.244852",
   "positions": [
     {
       "id": 22,
@@ -13,11 +13,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-06-07 09:18:53",
       "set_name": "MINI Cooper",
-      "current_p50": 132.25,
-      "effective_price": 119.03,
-      "market_value": 119.03,
-      "unrealized_pnl": 69.03,
-      "unrealized_pnl_pct": 138.1,
+      "current_p50": 134.75,
+      "effective_price": 121.28,
+      "market_value": 121.28,
+      "unrealized_pnl": 71.28,
+      "unrealized_pnl_pct": 142.6,
       "invested": 50.0
     },
     {
@@ -70,11 +70,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-06-05 19:52:35",
       "set_name": "James Bond Aston Martin DB5",
-      "current_p50": 130.0,
-      "effective_price": 117.0,
-      "market_value": 117.0,
-      "unrealized_pnl": 59.11,
-      "unrealized_pnl_pct": 102.1,
+      "current_p50": 123.75,
+      "effective_price": 111.38,
+      "market_value": 111.38,
+      "unrealized_pnl": 53.49,
+      "unrealized_pnl_pct": 92.4,
       "invested": 57.89
     },
     {
@@ -89,11 +89,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-20 07:32:40",
       "set_name": "Porsche 911",
-      "current_p50": 152.5,
-      "effective_price": 137.25,
-      "market_value": 137.25,
-      "unrealized_pnl": 30.86,
-      "unrealized_pnl_pct": 29.0,
+      "current_p50": 150.0,
+      "effective_price": 135.0,
+      "market_value": 135.0,
+      "unrealized_pnl": 28.61,
+      "unrealized_pnl_pct": 26.9,
       "invested": 106.39
     },
     {
@@ -108,11 +108,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-16 12:25:20",
       "set_name": "Dom's Dodge Charger",
-      "current_p50": 141.25,
-      "effective_price": 127.12,
-      "market_value": 127.12,
-      "unrealized_pnl": 27.73,
-      "unrealized_pnl_pct": 27.9,
+      "current_p50": 137.5,
+      "effective_price": 123.75,
+      "market_value": 123.75,
+      "unrealized_pnl": 24.36,
+      "unrealized_pnl_pct": 24.5,
       "invested": 99.39
     },
     {
@@ -241,11 +241,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-10 10:21:42",
       "set_name": "Volkswagen Beetle",
-      "current_p50": 157.25,
-      "effective_price": 141.53,
-      "market_value": 141.53,
-      "unrealized_pnl": 42.14,
-      "unrealized_pnl_pct": 42.4,
+      "current_p50": 154.75,
+      "effective_price": 139.28,
+      "market_value": 139.28,
+      "unrealized_pnl": 39.89,
+      "unrealized_pnl_pct": 40.1,
       "invested": 99.39
     },
     {
@@ -260,11 +260,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-10 10:17:15",
       "set_name": "Porsche 911",
-      "current_p50": 152.5,
-      "effective_price": 137.25,
-      "market_value": 137.25,
-      "unrealized_pnl": 50.36,
-      "unrealized_pnl_pct": 58.0,
+      "current_p50": 150.0,
+      "effective_price": 135.0,
+      "market_value": 135.0,
+      "unrealized_pnl": 48.11,
+      "unrealized_pnl_pct": 55.4,
       "invested": 86.89
     },
     {
@@ -279,11 +279,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-10 10:15:40",
       "set_name": "Porsche 911",
-      "current_p50": 152.5,
-      "effective_price": 137.25,
-      "market_value": 137.25,
-      "unrealized_pnl": 32.86,
-      "unrealized_pnl_pct": 31.5,
+      "current_p50": 150.0,
+      "effective_price": 135.0,
+      "market_value": 135.0,
+      "unrealized_pnl": 30.61,
+      "unrealized_pnl_pct": 29.3,
       "invested": 104.39
     },
     {
@@ -298,11 +298,11 @@
       "notes": "Winkel",
       "created_at": "2026-04-10 10:19:28",
       "set_name": "Lamborghini Countach 5000 QV",
-      "current_p50": 163.25,
-      "effective_price": 146.93,
-      "market_value": 146.93,
-      "unrealized_pnl": 11.94,
-      "unrealized_pnl_pct": 8.8,
+      "current_p50": 163.62,
+      "effective_price": 147.26,
+      "market_value": 147.26,
+      "unrealized_pnl": 12.27,
+      "unrealized_pnl_pct": 9.1,
       "invested": 134.99
     },
     {
@@ -317,11 +317,11 @@
       "notes": "Winkel",
       "created_at": "2026-04-10 10:19:51",
       "set_name": "Lamborghini Countach 5000 QV",
-      "current_p50": 163.25,
-      "effective_price": 146.93,
-      "market_value": 146.93,
-      "unrealized_pnl": 11.94,
-      "unrealized_pnl_pct": 8.8,
+      "current_p50": 163.62,
+      "effective_price": 147.26,
+      "market_value": 147.26,
+      "unrealized_pnl": 12.27,
+      "unrealized_pnl_pct": 9.1,
       "invested": 134.99
     },
     {
@@ -365,11 +365,11 @@
   ],
   "summary": {
     "total_invested": 1979.11,
-    "total_market_value": 2626.82,
-    "unrealized_pnl": 647.71,
-    "unrealized_pnl_pct": 32.7,
+    "total_market_value": 2611.74,
+    "unrealized_pnl": 632.63,
+    "unrealized_pnl_pct": 32.0,
     "realized_pnl": 0.0,
-    "unrealized_pnl_12m": 647.71,
-    "unrealized_pnl_12m_pct": 32.7
+    "unrealized_pnl_12m": 632.63,
+    "unrealized_pnl_12m_pct": 32.0
   }
 }
