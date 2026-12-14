@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:15:01.889334",
+  "generated_at": "2026-12-14T23:22:28.333764",
   "positions": [
     {
       "id": 22,
@@ -32,11 +32,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-06-07 09:41:44",
       "set_name": "Ferrari F40",
-      "current_p50": 203.0,
-      "effective_price": 182.7,
-      "market_value": 182.7,
-      "unrealized_pnl": 82.7,
-      "unrealized_pnl_pct": 82.7,
+      "current_p50": 199.25,
+      "effective_price": 179.33,
+      "market_value": 179.33,
+      "unrealized_pnl": 79.33,
+      "unrealized_pnl_pct": 79.3,
       "invested": 100.0
     },
     {
@@ -108,11 +108,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-16 12:25:20",
       "set_name": "Dom's Dodge Charger",
-      "current_p50": 137.5,
-      "effective_price": 123.75,
-      "market_value": 123.75,
-      "unrealized_pnl": 24.36,
-      "unrealized_pnl_pct": 24.5,
+      "current_p50": 125.0,
+      "effective_price": 112.5,
+      "market_value": 112.5,
+      "unrealized_pnl": 13.11,
+      "unrealized_pnl_pct": 13.2,
       "invested": 99.39
     },
     {
@@ -222,11 +222,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-10 10:21:10",
       "set_name": "Ducati Panigale V4 S",
-      "current_p50": 136.25,
-      "effective_price": 122.62,
-      "market_value": 122.62,
-      "unrealized_pnl": 18.23,
-      "unrealized_pnl_pct": 17.5,
+      "current_p50": 140.0,
+      "effective_price": 126.0,
+      "market_value": 126.0,
+      "unrealized_pnl": 21.61,
+      "unrealized_pnl_pct": 20.7,
       "invested": 104.39
     },
     {
@@ -355,21 +355,21 @@
       "notes": "",
       "created_at": "2026-04-11 10:19:17",
       "set_name": "Porsche 911",
-      "current_p50": 99.5,
-      "effective_price": 89.55,
-      "market_value": 89.55,
-      "unrealized_pnl": 43.6,
-      "unrealized_pnl_pct": 94.9,
+      "current_p50": 98.5,
+      "effective_price": 88.65,
+      "market_value": 88.65,
+      "unrealized_pnl": 42.7,
+      "unrealized_pnl_pct": 92.9,
       "invested": 45.95
     }
   ],
   "summary": {
     "total_invested": 1979.11,
-    "total_market_value": 2611.74,
-    "unrealized_pnl": 632.63,
-    "unrealized_pnl_pct": 32.0,
+    "total_market_value": 2599.6,
+    "unrealized_pnl": 620.49,
+    "unrealized_pnl_pct": 31.4,
     "realized_pnl": 0.0,
-    "unrealized_pnl_12m": 632.63,
-    "unrealized_pnl_12m_pct": 32.0
+    "unrealized_pnl_12m": 620.49,
+    "unrealized_pnl_12m_pct": 31.4
   }
 }
