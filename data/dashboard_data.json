@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T01:39:45.709220",
-  "scraped_at": "2026-12-16T01:39:10.231722",
+  "generated_at": "2026-12-16T08:15:22.719378",
+  "scraped_at": "2026-12-16T08:15:19.285548",
   "platform_labels": {
     "vinted_nl": "Vinted NL",
     "marktplaats": "Marktplaats"
@@ -2208,21 +2208,21 @@
           "is_reserved": false
         },
         {
-          "id": "m2473935455",
+          "id": "m2474702539",
           "set_number": "10220",
-          "title": "LEGO Creator Expert 10220 Volkswagen T1 Camper Van",
-          "price": 125.0,
+          "title": "Lego Creator 10220 Volkswagen T1 Camper Van - Compleet",
+          "price": 95.0,
           "price_type": "bidding",
           "current_bid": null,
-          "ask_price": 125.0,
+          "ask_price": 95.0,
           "condition_category": "CIB",
-          "description": "Prachtige lego creator expert volkswagen t1 camper van (setnummer 10220). Deze iconische set is zorgvuldig gebouwd en verkeert in uitstekende staat. Inclusief de originele doos en beide instructieboek",
-          "location": "Eindhoven",
-          "url": "https://link.marktplaats.nl/m2473935455",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c588fb42-60bb-44ee-8626-890581fc3e0d?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-05",
-          "days_listed": 11,
-          "seller_name": "Bryan",
+          "description": "Prachtige lego creator volkswagen t1 camper van (set 10220). De set is compleet, inclusief de originele doos en beide instructieboekjes. De stenen zijn netjes per stap uit elkaar gehaald en verpakt in",
+          "location": "Amsterdam",
+          "url": "https://link.marktplaats.nl/m2474702539",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/95a5c599-f41b-46aa-a7bb-eacf1dab7ee4?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-07",
+          "days_listed": 9,
+          "seller_name": "TwanVerbeek",
           "source": "marktplaats",
           "is_reserved": false
         }
@@ -6024,25 +6024,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2468883815",
-          "set_number": "10248",
-          "title": "Lego 10248 Creator Expert Ferrari F40 Nieuw Sealed",
-          "price": 330.0,
-          "price_type": "fixed",
-          "current_bid": null,
-          "ask_price": 330.0,
-          "condition_category": "NIB",
-          "description": "Lego 10248 creator expert ferrari f40 nieuw sealed",
-          "location": "Zoetermeer",
-          "url": "https://link.marktplaats.nl/m2468883815",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a57bc33c-068f-4722-9880-850ddbbd6552?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-11-22",
-          "days_listed": 24,
-          "seller_name": "AM",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2476762907",
           "set_number": "10248",
           "title": "LEGO Creator Expert 10248 Ferrari F40 * 't LEGOhuis *",
@@ -6058,6 +6039,25 @@
           "date_posted": "2026-12-13",
           "days_listed": 3,
           "seller_name": "'t LEGOhuis",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2468883815",
+          "set_number": "10248",
+          "title": "Lego 10248 Creator Expert Ferrari F40 Nieuw Sealed",
+          "price": 330.0,
+          "price_type": "fixed",
+          "current_bid": null,
+          "ask_price": 330.0,
+          "condition_category": "NIB",
+          "description": "Lego 10248 creator expert ferrari f40 nieuw sealed",
+          "location": "Zoetermeer",
+          "url": "https://link.marktplaats.nl/m2468883815",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a57bc33c-068f-4722-9880-850ddbbd6552?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-11-22",
+          "days_listed": 24,
+          "seller_name": "AM",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -6293,7 +6293,7 @@
           "market_value": 179.0,
           "discount_pct": 25,
           "is_trader": false,
-          "seller_count": 3,
+          "seller_count": 4,
           "category": "steal"
         },
         {
@@ -13056,6 +13056,17 @@
           "details": "€5 < 20% of retail €150",
           "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/61fb010a-b685-421a-9648-ae446aa7f5b3?rule=ecg_mp_eps$_82.jpg",
           "url": "https://link.marktplaats.nl/m2471276982"
+        },
+        {
+          "log_date": "2026-12-16",
+          "platform": "marktplaats",
+          "set_number": "10262",
+          "listing_id": "m2471276982",
+          "title": "4x Lego 37195 flat silver wheel cover (van set 10262)",
+          "price": 5.0,
+          "details": "€5 < 20% of retail €150",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/61fb010a-b685-421a-9648-ae446aa7f5b3?rule=ecg_mp_eps$_82.jpg",
+          "url": "https://link.marktplaats.nl/m2471276982"
         }
       ],
       "hot_score_nib": 18,
@@ -13881,22 +13892,22 @@
         "marktplaats": {
           "NIB": {
             "active_count": 10,
-            "appeared_7d": 7,
+            "appeared_7d": 8,
             "sell_price_realistic": 140.0,
             "p10": 124.5,
             "p25": 136.25,
-            "p50": 145.0,
+            "p50": 152.5,
             "price_buckets": {
               "120-130": 2,
               "130-140": 1,
-              "140-150": 3,
-              "160-170": 2,
+              "140-150": 2,
+              "160-170": 3,
               "170-180": 1,
               "180-190": 1
             },
-            "disappeared_7d": 14,
-            "total_disappeared": 141,
-            "disappeared_14d": 17,
+            "disappeared_7d": 15,
+            "total_disappeared": 142,
+            "disappeared_14d": 18,
             "disappeared_prior_14d": 32,
             "active_count_14d_ago": 11,
             "listings": [
@@ -13946,15 +13957,6 @@
                 "price_type": "bidding"
               },
               {
-                "title": "Lego 10265 Ford Mustang - Nieuw & Sealed",
-                "price": 145.0,
-                "url": "https://link.marktplaats.nl/m2475157855",
-                "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/30affc7e-8c45-413c-b041-8cc11fd9ad10?rule=ecg_mp_eps$_82.jpg",
-                "is_reserved": false,
-                "seller_name": "De Haan",
-                "price_type": "fixed"
-              },
-              {
                 "title": "NIEUW SEALED - LEGO Creator Expert Ford Mustang 10265",
                 "price": 160.0,
                 "url": "https://link.marktplaats.nl/m2471818443",
@@ -13970,6 +13972,15 @@
                 "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7e842fcc-72ac-438d-a4e3-ab3affd9c14b?rule=ecg_mp_eps$_82.jpg",
                 "is_reserved": false,
                 "seller_name": "'t LEGOhuis",
+                "price_type": "fixed"
+              },
+              {
+                "title": "Te Koop: LEGO Creator Expert 10265 – Ford Mustang",
+                "price": 165.0,
+                "url": "https://link.marktplaats.nl/m2477549329",
+                "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/372935b3-5656-428d-8f16-054f6f37d028?rule=ecg_mp_eps$_82.jpg",
+                "is_reserved": false,
+                "seller_name": "Christiaan",
                 "price_type": "fixed"
               },
               {
@@ -14038,15 +14049,6 @@
                 "is_reserved": false
               },
               {
-                "price": 145.0,
-                "url": "https://link.marktplaats.nl/m2475157855",
-                "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/30affc7e-8c45-413c-b041-8cc11fd9ad10?rule=ecg_mp_eps$_82.jpg",
-                "seller_name": "De Haan",
-                "price_type": "fixed",
-                "title": "Lego 10265 Ford Mustang - Nieuw & Sealed",
-                "is_reserved": false
-              },
-              {
                 "price": 160.0,
                 "url": "https://link.marktplaats.nl/m2471818443",
                 "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6ae3eaff-b7ad-45f2-86ed-5f8fa33a5ba2?rule=ecg_mp_eps$_82.jpg",
@@ -14062,6 +14064,15 @@
                 "seller_name": "'t LEGOhuis",
                 "price_type": "fixed",
                 "title": "LEGO Creator Expert 10265 Ford Mustang * ‘t LEGOhuis *",
+                "is_reserved": false
+              },
+              {
+                "price": 165.0,
+                "url": "https://link.marktplaats.nl/m2477549329",
+                "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/372935b3-5656-428d-8f16-054f6f37d028?rule=ecg_mp_eps$_82.jpg",
+                "seller_name": "Christiaan",
+                "price_type": "fixed",
+                "title": "Te Koop: LEGO Creator Expert 10265 – Ford Mustang",
                 "is_reserved": false
               },
               {
@@ -15120,6 +15131,25 @@
           "is_reserved": false
         },
         {
+          "id": "m2477549329",
+          "set_number": "10265",
+          "title": "Te Koop: LEGO Creator Expert 10265 – Ford Mustang",
+          "price": 165.0,
+          "price_type": "fixed",
+          "current_bid": null,
+          "ask_price": 165.0,
+          "condition_category": "NIB",
+          "description": "🚗 te koop: lego creator expert 10265 – ford mustang (nieuw & gesealed) gedetailleerd lego creator expert‑model van de klassieke 1967 ford mustang gt fastback. Met authentieke details zoals openen",
+          "location": "Grathem",
+          "url": "https://link.marktplaats.nl/m2477549329",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/372935b3-5656-428d-8f16-054f6f37d028?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-16",
+          "days_listed": 0,
+          "seller_name": "Christiaan",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
           "id": "m2476052270",
           "set_number": "10265",
           "title": "Lego creator expert Ford Mustang 10265",
@@ -15234,21 +15264,21 @@
           "is_reserved": false
         },
         {
-          "id": "m2473860204",
+          "id": "m2468763083",
           "set_number": "10265",
-          "title": "LEGO Icons Ford Mustang 10265 - Compleet met doos",
-          "price": 110.0,
-          "price_type": "bidding",
+          "title": "Lego Ford Mustang  10265    nieuw in ongeopende doos",
+          "price": 125.0,
+          "price_type": "fixed",
           "current_bid": null,
-          "ask_price": 110.0,
-          "condition_category": "CIB",
-          "description": "Prachtige lego icons ford mustang (setnummer 10265) te koop. Deze iconische set uit 1967 is zorgvuldig opgebouwd en verkeert in uitstekende staat. De set is zo goed als compleet en wordt geleverd incl",
-          "location": "Moordrecht",
-          "url": "https://link.marktplaats.nl/m2473860204",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/127b3c54-e02a-4bc1-a9d0-6d4f90cbf28e?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-05",
-          "days_listed": 11,
-          "seller_name": "TeKoop",
+          "ask_price": 125.0,
+          "condition_category": "NIB",
+          "description": "Lego ford mustang in ongeopende doos. Af te halen regio oss. Verzenden mogelijk op kosten van de ontvanger. Wordt goed verpakt. Vaste prijs!",
+          "location": "Ravenstein",
+          "url": "https://link.marktplaats.nl/m2468763083",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/28f7fa58-5908-4de9-a15f-fc4d1d32bcb4?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-12",
+          "days_listed": 4,
+          "seller_name": "Frank",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -15272,21 +15302,21 @@
           "is_reserved": false
         },
         {
-          "id": "m2468763083",
+          "id": "m2473860204",
           "set_number": "10265",
-          "title": "Lego Ford Mustang  10265    nieuw in ongeopende doos",
-          "price": 125.0,
-          "price_type": "fixed",
+          "title": "LEGO Icons Ford Mustang 10265 - Compleet met doos",
+          "price": 110.0,
+          "price_type": "bidding",
           "current_bid": null,
-          "ask_price": 125.0,
-          "condition_category": "NIB",
-          "description": "Lego ford mustang in ongeopende doos. Af te halen regio oss. Verzenden mogelijk op kosten van de ontvanger. Wordt goed verpakt. Vaste prijs!",
-          "location": "Ravenstein",
-          "url": "https://link.marktplaats.nl/m2468763083",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/28f7fa58-5908-4de9-a15f-fc4d1d32bcb4?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-12",
-          "days_listed": 4,
-          "seller_name": "Frank",
+          "ask_price": 110.0,
+          "condition_category": "CIB",
+          "description": "Prachtige lego icons ford mustang (setnummer 10265) te koop. Deze iconische set uit 1967 is zorgvuldig opgebouwd en verkeert in uitstekende staat. De set is zo goed als compleet en wordt geleverd incl",
+          "location": "Moordrecht",
+          "url": "https://link.marktplaats.nl/m2473860204",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/127b3c54-e02a-4bc1-a9d0-6d4f90cbf28e?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-05",
+          "days_listed": 11,
+          "seller_name": "TeKoop",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -15325,25 +15355,6 @@
           "date_posted": "2026-12-07",
           "days_listed": 9,
           "seller_name": "BrickKingz",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
-          "id": "m2474264435",
-          "set_number": "10265",
-          "title": "Lego Creator Expert 10265 Ford Mustang - Nieuw in doos",
-          "price": 185.0,
-          "price_type": "bidding",
-          "current_bid": null,
-          "ask_price": 185.0,
-          "condition_category": "NIB",
-          "description": "Te koop aangeboden: de iconische lego creator expert 10265 ford mustang. Deze prachtige set is helemaal nieuw in de doos, ongeopend en sealed. Perfect voor de liefhebber en verzamelaar. Bouw je eigen ",
-          "location": "Doetinchem",
-          "url": "https://link.marktplaats.nl/m2474264435",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a83cf2aa-3762-4aec-a958-1c89517ea036?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-06",
-          "days_listed": 10,
-          "seller_name": "D&R",
           "source": "marktplaats",
           "is_reserved": false
         }
@@ -15438,12 +15449,12 @@
           "url": "https://link.marktplaats.nl/m2472614798"
         }
       ],
-      "hot_score_nib": 56,
+      "hot_score_nib": 58,
       "hot_score_cib": 12,
       "retirement_indicator": {
         "direction": "stable",
         "pct": 0,
-        "annual_return_pct": 0.0
+        "annual_return_pct": 0.8
       },
       "deals": [
         {
@@ -21764,25 +21775,6 @@
       ],
       "mp_listings": [
         {
-          "id": "m2476340301",
-          "set_number": "10274",
-          "title": "LEGO Ghostbusters Ecto-1 auto (10274)",
-          "price": 160.0,
-          "price_type": "bidding",
-          "current_bid": null,
-          "ask_price": 160.0,
-          "condition_category": "CIB",
-          "description": "Lego ghostbusters ecto-1 auto (10274) te koop. Helemaal compleet met doos en boekje en in uitstekende staat.",
-          "location": "'s-Gravenhage",
-          "url": "https://link.marktplaats.nl/m2476340301",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c31eec87-3734-453f-ab1a-135f306d7470?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-12",
-          "days_listed": 4,
-          "seller_name": "Dennis",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2477493517",
           "set_number": "10274",
           "title": "LEGO 10274 Ghostbusters ECTO-1 SEALED",
@@ -21798,6 +21790,25 @@
           "date_posted": "2026-12-15",
           "days_listed": 1,
           "seller_name": "Het huis moet leeg",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2476340301",
+          "set_number": "10274",
+          "title": "LEGO Ghostbusters Ecto-1 auto (10274)",
+          "price": 160.0,
+          "price_type": "bidding",
+          "current_bid": null,
+          "ask_price": 160.0,
+          "condition_category": "CIB",
+          "description": "Lego ghostbusters ecto-1 auto (10274) te koop. Helemaal compleet met doos en boekje en in uitstekende staat.",
+          "location": "'s-Gravenhage",
+          "url": "https://link.marktplaats.nl/m2476340301",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c31eec87-3734-453f-ab1a-135f306d7470?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-12",
+          "days_listed": 4,
+          "seller_name": "Dennis",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -24359,6 +24370,17 @@
           "details": "€20 < 20% of retail €180",
           "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/43b99459-6584-4d4c-88b2-4c48ca1a336e?rule=ecg_mp_eps$_82.jpg",
           "url": "https://link.marktplaats.nl/m2474680821"
+        },
+        {
+          "log_date": "2026-12-16",
+          "platform": "marktplaats",
+          "set_number": "10279",
+          "listing_id": "m2474680821",
+          "title": "Nieuwe lego beschrijving van set 10279",
+          "price": 19.95,
+          "details": "€20 < 20% of retail €180",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/43b99459-6584-4d4c-88b2-4c48ca1a336e?rule=ecg_mp_eps$_82.jpg",
+          "url": "https://link.marktplaats.nl/m2474680821"
         }
       ],
       "hot_score_nib": 18,
@@ -26660,6 +26682,28 @@
           "url": "https://link.marktplaats.nl/m2465461866"
         },
         {
+          "log_date": "2026-12-16",
+          "platform": "marktplaats",
+          "set_number": "10290",
+          "listing_id": "m2465462338",
+          "title": "Lego Duplo Truck Pickup Flatbed (zie foto's)",
+          "price": 2.49,
+          "details": "€2 < 20% of retail €130",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/34da32c5-86f8-4159-8147-8dd2186a94b5?rule=ecg_mp_eps$_82.jpg",
+          "url": "https://link.marktplaats.nl/m2465462338"
+        },
+        {
+          "log_date": "2026-12-16",
+          "platform": "marktplaats",
+          "set_number": "10290",
+          "listing_id": "m2465461866",
+          "title": "Lego Duplo Truck Pickup Flatbed (zie foto's) 2",
+          "price": 2.49,
+          "details": "€2 < 20% of retail €130",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6734afea-f88d-47de-9fab-fa2b3fc25a3a?rule=ecg_mp_eps$_82.jpg",
+          "url": "https://link.marktplaats.nl/m2465461866"
+        },
+        {
           "log_date": "2026-12-09",
           "platform": "marktplaats",
           "set_number": "10290",
@@ -26936,6 +26980,28 @@
         },
         {
           "log_date": "2026-12-15",
+          "platform": "marktplaats",
+          "set_number": "10290",
+          "listing_id": "m2470432754",
+          "title": "Lego City pickup truck met minifiguur",
+          "price": 5.0,
+          "details": "€5 < 20% of retail €130",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9456315e-4a16-421f-957a-c5d1cd860b31?rule=ecg_mp_eps$_82.jpg",
+          "url": "https://link.marktplaats.nl/m2470432754"
+        },
+        {
+          "log_date": "2026-12-16",
+          "platform": "marktplaats",
+          "set_number": "10290",
+          "listing_id": "m2473358099",
+          "title": "Lego 329 Vintage Bernard Bear Pickup Truck",
+          "price": 5.0,
+          "details": "€5 < 20% of retail €130",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ee2c7f46-2db0-4cf4-89ca-779515ab576e?rule=ecg_mp_eps$_82.jpg",
+          "url": "https://link.marktplaats.nl/m2473358099"
+        },
+        {
+          "log_date": "2026-12-16",
           "platform": "marktplaats",
           "set_number": "10290",
           "listing_id": "m2470432754",
@@ -28902,25 +28968,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2475999628",
-          "set_number": "10295",
-          "title": "LEGO Creator Expert Porsche 911 (10295) - Gebouwd",
-          "price": 130.0,
-          "price_type": "bidding",
-          "current_bid": null,
-          "ask_price": 130.0,
-          "condition_category": "CIB",
-          "description": "Prachtige en reeds gebouwde lego porsche 911 (set 10295). De set is compleet met de originele doos en toebehoren. Kan zowel als targa als turbo gebouwd worden. Optioneel is er een bijpassende muurbeug",
-          "location": "Enschede",
-          "url": "https://link.marktplaats.nl/m2475999628",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/074338e3-12fd-4c72-84a0-9099e831a783?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-11",
-          "days_listed": 5,
-          "seller_name": "wellez",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2468310922",
           "set_number": "10295",
           "title": "Lego 10295 Porsche 911 Turbo Targa Icons Nieuw",
@@ -28936,6 +28983,25 @@
           "date_posted": "2026-11-21",
           "days_listed": 25,
           "seller_name": "HJ",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2475999628",
+          "set_number": "10295",
+          "title": "LEGO Creator Expert Porsche 911 (10295) - Gebouwd",
+          "price": 130.0,
+          "price_type": "bidding",
+          "current_bid": null,
+          "ask_price": 130.0,
+          "condition_category": "CIB",
+          "description": "Prachtige en reeds gebouwde lego porsche 911 (set 10295). De set is compleet met de originele doos en toebehoren. Kan zowel als targa als turbo gebouwd worden. Optioneel is er een bijpassende muurbeug",
+          "location": "Enschede",
+          "url": "https://link.marktplaats.nl/m2475999628",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/074338e3-12fd-4c72-84a0-9099e831a783?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-11",
+          "days_listed": 5,
+          "seller_name": "wellez",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -29208,6 +29274,17 @@
         },
         {
           "log_date": "2026-12-15",
+          "platform": "marktplaats",
+          "set_number": "10295",
+          "listing_id": "m2473072018",
+          "title": "Mooie zilveren Fuchs velgen voor de Lego Porsche 911 (10295)",
+          "price": 13.0,
+          "details": "€13 < 20% of retail €140",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b6bbc108-f3fa-4c9b-92ba-50d0dab93fd1?rule=ecg_mp_eps$_82.jpg",
+          "url": "https://link.marktplaats.nl/m2473072018"
+        },
+        {
+          "log_date": "2026-12-16",
           "platform": "marktplaats",
           "set_number": "10295",
           "listing_id": "m2473072018",
@@ -30049,22 +30126,22 @@
         },
         "marktplaats": {
           "NIB": {
-            "active_count": 10,
+            "active_count": 9,
             "appeared_7d": 7,
             "sell_price_realistic": 79.95,
-            "p10": 72.0,
+            "p10": 71.0,
             "p25": 75.0,
-            "p50": 79.97,
+            "p50": 79.95,
             "price_buckets": {
               "60-70": 1,
               "70-80": 4,
-              "80-90": 3,
+              "80-90": 2,
               "90-100": 1,
               "100-110": 1
             },
             "disappeared_7d": 15,
-            "total_disappeared": 103,
-            "disappeared_14d": 20,
+            "total_disappeared": 104,
+            "disappeared_14d": 21,
             "disappeared_prior_14d": 29,
             "active_count_14d_ago": 9,
             "listings": [
@@ -30112,15 +30189,6 @@
                 "is_reserved": false,
                 "seller_name": "Oscar",
                 "price_type": "fixed"
-              },
-              {
-                "title": "Lego 10298 Vespa Nieuw in doos",
-                "price": 80.0,
-                "url": "https://link.marktplaats.nl/m2471126940",
-                "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/74f7900e-a126-46e5-bd60-b888a65c5057?rule=ecg_mp_eps$_82.jpg",
-                "is_reserved": false,
-                "seller_name": "akkie",
-                "price_type": "bidding"
               },
               {
                 "title": "Lego 10298 Vespa (Nieuw)",
@@ -30207,15 +30275,6 @@
               },
               {
                 "price": 80.0,
-                "url": "https://link.marktplaats.nl/m2471126940",
-                "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/74f7900e-a126-46e5-bd60-b888a65c5057?rule=ecg_mp_eps$_82.jpg",
-                "seller_name": "akkie",
-                "price_type": "bidding",
-                "title": "Lego 10298 Vespa Nieuw in doos",
-                "is_reserved": false
-              },
-              {
-                "price": 80.0,
                 "url": "https://link.marktplaats.nl/m2471258924",
                 "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4db733de-c432-474a-b3fc-fe68c2bc17fa?rule=ecg_mp_eps$_82.jpg",
                 "seller_name": "Lego & More 079",
@@ -30253,22 +30312,22 @@
             ]
           },
           "CIB": {
-            "active_count": 10,
+            "active_count": 9,
             "appeared_7d": 5,
             "sell_price_realistic": 60.0,
-            "p10": 47.5,
+            "p10": 45.0,
             "p25": 50.0,
-            "p50": 65.0,
+            "p50": 60.0,
             "price_buckets": {
               "20-30": 1,
               "50-60": 3,
               "60-70": 1,
-              "70-80": 4,
+              "70-80": 3,
               "90-100": 1
             },
             "disappeared_7d": 8,
-            "total_disappeared": 107,
-            "disappeared_14d": 16,
+            "total_disappeared": 108,
+            "disappeared_14d": 17,
             "disappeared_prior_14d": 22,
             "active_count_14d_ago": 10,
             "listings": [
@@ -30315,15 +30374,6 @@
                 "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/064ce2a0-78cb-444d-a188-4b0109547acd?rule=ecg_mp_eps$_82.jpg",
                 "is_reserved": false,
                 "seller_name": "Lucky Cat",
-                "price_type": "fixed"
-              },
-              {
-                "title": "Lego Creator Expert Vespa 125 (10298) - Zo goed als nieuw",
-                "price": 70.0,
-                "url": "https://link.marktplaats.nl/m2471109052",
-                "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/869c03c2-5b54-4366-b90e-433536fdeb5e?rule=ecg_mp_eps$_82.jpg",
-                "is_reserved": false,
-                "seller_name": "Timmermans",
                 "price_type": "fixed"
               },
               {
@@ -30407,15 +30457,6 @@
                 "seller_name": "Lucky Cat",
                 "price_type": "fixed",
                 "title": "Lego 10298 blauw Vespa\nMet doos en boekjes\nis gedemonteerd e",
-                "is_reserved": false
-              },
-              {
-                "price": 70.0,
-                "url": "https://link.marktplaats.nl/m2471109052",
-                "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/869c03c2-5b54-4366-b90e-433536fdeb5e?rule=ecg_mp_eps$_82.jpg",
-                "seller_name": "Timmermans",
-                "price_type": "fixed",
-                "title": "Lego Creator Expert Vespa 125 (10298) - Zo goed als nieuw",
                 "is_reserved": false
               },
               {
@@ -31169,7 +31210,7 @@
           "condition": "CIB",
           "sell_price_fast": 50.0,
           "sell_price_realistic": 60.0,
-          "active_count": 11
+          "active_count": 10
         }
       ],
       "mp_listings": [
@@ -31250,25 +31291,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2476621005",
-          "set_number": "10298",
-          "title": "Lego 10298 Ideas Vespa",
-          "price": 75.0,
-          "price_type": "fixed",
-          "current_bid": null,
-          "ask_price": 75.0,
-          "condition_category": "NIB",
-          "description": "Nieuw in doos, vaste prijs",
-          "location": "Zwijndrecht",
-          "url": "https://link.marktplaats.nl/m2476621005",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c804ea55-f90c-42be-a02b-f2a87e7876d8?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-13",
-          "days_listed": 3,
-          "seller_name": "willem",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2477285419",
           "set_number": "10298",
           "title": "Lego 10298 Vespa 125 scooter 1960 Nieuw in doos",
@@ -31284,6 +31306,25 @@
           "date_posted": "2026-12-15",
           "days_listed": 1,
           "seller_name": "MasseyFerguson79",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2476621005",
+          "set_number": "10298",
+          "title": "Lego 10298 Ideas Vespa",
+          "price": 75.0,
+          "price_type": "fixed",
+          "current_bid": null,
+          "ask_price": 75.0,
+          "condition_category": "NIB",
+          "description": "Nieuw in doos, vaste prijs",
+          "location": "Zwijndrecht",
+          "url": "https://link.marktplaats.nl/m2476621005",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c804ea55-f90c-42be-a02b-f2a87e7876d8?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-13",
+          "days_listed": 3,
+          "seller_name": "willem",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -31383,25 +31424,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2471126940",
-          "set_number": "10298",
-          "title": "Lego 10298 Vespa Nieuw in doos",
-          "price": 80.0,
-          "price_type": "bidding",
-          "current_bid": null,
-          "ask_price": 80.0,
-          "condition_category": "NIB",
-          "description": "Lego 10298 vespa set is nieuw in gesealde doos! Kijk ook eens bij mijn andere advertenties!!",
-          "location": "Apeldoorn",
-          "url": "https://link.marktplaats.nl/m2471126940",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/74f7900e-a126-46e5-bd60-b888a65c5057?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-11-28",
-          "days_listed": 18,
-          "seller_name": "akkie",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2472160516",
           "set_number": "10298",
           "title": "Lego 10298 blauw Vespa\nMet doos en boekjes\nis gedemonteerd e",
@@ -31457,10 +31479,29 @@
           "seller_name": "Lego & More 079",
           "source": "marktplaats",
           "is_reserved": false
+        },
+        {
+          "id": "m2476511015",
+          "set_number": "10298",
+          "title": "LEGO Vespa 125 (10298) - Ongeopend en Sealed",
+          "price": 75.0,
+          "price_type": "fixed",
+          "current_bid": null,
+          "ask_price": 75.0,
+          "condition_category": "NIB",
+          "description": "Een nieuwe, ongeopende en gesealde lego vespa 125 set (10298). Deze prachtige set is perfect voor liefhebbers van lego en klassieke scooters. De doos is in nette staat, ideaal voor verzamelaars of als",
+          "location": "Westervoort",
+          "url": "https://link.marktplaats.nl/m2476511015",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/3ee768ff-f57f-48b1-b366-f17f5a120bf0?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-13",
+          "days_listed": 3,
+          "seller_name": "PePa",
+          "source": "marktplaats",
+          "is_reserved": false
         }
       ],
       "price_too_low_7d": [],
-      "hot_score_nib": 52,
+      "hot_score_nib": 55,
       "hot_score_cib": 11,
       "retirement_indicator": {
         "direction": "down",
@@ -31477,12 +31518,12 @@
           "title": "LEGO Creator Expert Vespa 125 (10298) - Gedeeltelijk gebouwd",
           "is_reserved": false,
           "condition": "CIB",
-          "p50": 62.0,
-          "market_value": 56.0,
-          "discount_pct": 56,
+          "p50": 60.0,
+          "market_value": 54.0,
+          "discount_pct": 54,
           "is_trader": false,
           "seller_count": 1,
-          "category": "steal"
+          "category": "deal"
         }
       ],
       "bcg_nib": "question_mark",
@@ -32599,12 +32640,6 @@
               "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/07f43c91-8be6-4c55-9932-e9a628505d6a?rule=ecg_mp_eps$_82.jpg"
             },
             {
-              "title": "LEGO 10300 Back to the Future Time Machine",
-              "price": 194.05,
-              "url": "https://link.marktplaats.nl/a1532868763",
-              "image_url": "https://admarkt-cdn.marktplaats.com/api/v1/icas-mp-pro-admarkt/images/5c/5c7249a1-f739-4279-8179-877dc344ed8a?rule=eps_82.JPG"
-            },
-            {
               "title": "Back to the Future tijdmachine 10300 | Icons | LEGO",
               "price": 199.99,
               "url": "https://link.marktplaats.nl/m2472769127",
@@ -33340,25 +33375,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2475780896",
-          "set_number": "10300",
-          "title": "LEGO 10300 Back to the Future tijdmachine",
-          "price": 165.0,
-          "price_type": "fixed",
-          "current_bid": null,
-          "ask_price": 165.0,
-          "condition_category": "NIB",
-          "description": "Hierbij bied ik de lego 10300 back to the future tijdmachine te koop aan. De set is compleet nieuw in doos voor een vaste lage prijs van € 165,-.",
-          "location": "Boxmeer",
-          "url": "https://link.marktplaats.nl/m2475780896",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6de30862-15a8-41c0-9209-d9f590e75b96?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-10",
-          "days_listed": 6,
-          "seller_name": "martin",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2476161330",
           "set_number": "10300",
           "title": "Lego 10300 Delorean \nMet doos , boekje en reserve onderdelen",
@@ -33378,40 +33394,21 @@
           "is_reserved": false
         },
         {
-          "id": "m2470996920",
+          "id": "m2475780896",
           "set_number": "10300",
-          "title": "Lego 10300 back to the future",
-          "price": 160.0,
+          "title": "LEGO 10300 Back to the Future tijdmachine",
+          "price": 165.0,
           "price_type": "fixed",
           "current_bid": null,
-          "ask_price": 160.0,
+          "ask_price": 165.0,
           "condition_category": "NIB",
-          "description": "Lego 10300 nieuw in doos",
-          "location": "Gouda",
-          "url": "https://link.marktplaats.nl/m2470996920",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f12944f3-8dd5-4a83-b7e1-779a09c20997?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-11-28",
-          "days_listed": 18,
-          "seller_name": "DOS",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
-          "id": "a1532868763",
-          "set_number": "10300",
-          "title": "LEGO 10300 Back to the Future Time Machine",
-          "price": 194.05,
-          "price_type": "fixed",
-          "current_bid": null,
-          "ask_price": 194.05,
-          "condition_category": "unknown",
-          "description": "Are you a back to the future fan? Then you'll love the lego® back to the future time machine (10300) set, designed for adults. Immerse yourself in one of the most famous trilogies of all time by b",
-          "location": "",
-          "url": "https://link.marktplaats.nl/a1532868763",
-          "image_url": "https://admarkt-cdn.marktplaats.com/api/v1/icas-mp-pro-admarkt/images/5c/5c7249a1-f739-4279-8179-877dc344ed8a?rule=eps_82.JPG",
-          "date_posted": "2026-11-28",
-          "days_listed": 18,
-          "seller_name": "Paloma Tech",
+          "description": "Hierbij bied ik de lego 10300 back to the future tijdmachine te koop aan. De set is compleet nieuw in doos voor een vaste lage prijs van € 165,-.",
+          "location": "Boxmeer",
+          "url": "https://link.marktplaats.nl/m2475780896",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6de30862-15a8-41c0-9209-d9f590e75b96?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-10",
+          "days_listed": 6,
+          "seller_name": "martin",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -33431,6 +33428,25 @@
           "date_posted": "2026-12-13",
           "days_listed": 3,
           "seller_name": "DCD Lego",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2470996920",
+          "set_number": "10300",
+          "title": "Lego 10300 back to the future",
+          "price": 160.0,
+          "price_type": "fixed",
+          "current_bid": null,
+          "ask_price": 160.0,
+          "condition_category": "NIB",
+          "description": "Lego 10300 nieuw in doos",
+          "location": "Gouda",
+          "url": "https://link.marktplaats.nl/m2470996920",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f12944f3-8dd5-4a83-b7e1-779a09c20997?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-11-28",
+          "days_listed": 18,
+          "seller_name": "DOS",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -33602,6 +33618,25 @@
           "date_posted": "2026-12-03",
           "days_listed": 13,
           "seller_name": "Remko",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2466666456",
+          "set_number": "10300",
+          "title": "LEGO - 10300 - Back to the future - Nieuw en ongeopend",
+          "price": 175.0,
+          "price_type": "fixed",
+          "current_bid": null,
+          "ask_price": 175.0,
+          "condition_category": "NIB",
+          "description": "Lego 10300 - back to the future - tijdmachine set is nieuw en ongeopend. Altijd in het donker en in een rook- en huisdiervrij huis bewaard. Doos heeft een kleine beschadiging, zie foto. Op de officiël",
+          "location": "Rosmalen",
+          "url": "https://link.marktplaats.nl/m2466666456",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/aca4d417-3cba-4c17-9d37-f8900e2982cf?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-11-16",
+          "days_listed": 30,
+          "seller_name": "Maus",
           "source": "marktplaats",
           "is_reserved": false
         }
@@ -35584,21 +35619,21 @@
           "is_reserved": false
         },
         {
-          "id": "m2474264979",
+          "id": "m2473854411",
           "set_number": "10304",
-          "title": "Lego Icons 10304 Chevrolet Camaro Z28 - Nieuw in doos",
-          "price": 185.0,
+          "title": "LEGO Icons 10304 Chevrolet Camaro Z/28 1969 Compleet",
+          "price": 110.0,
           "price_type": "bidding",
           "current_bid": null,
-          "ask_price": 185.0,
+          "ask_price": 110.0,
           "condition_category": "CIB",
-          "description": "Prachtige en nog helemaal nieuwe lego icons set (10304): de chevrolet camaro z28. De doos is ongeopend en verkeert in perfecte nieuwstaat. Deze indrukwekkende set bestaat uit 1456 onderdelen en biedt ",
-          "location": "Doetinchem",
-          "url": "https://link.marktplaats.nl/m2474264979",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b12f1d1a-4a1c-47c7-9ecf-5d21d47a9036?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-06",
-          "days_listed": 10,
-          "seller_name": "D&R",
+          "description": "Prachtige en complete lego icons chevrolet camaro z/28 (set 10304). Deze iconische amerikaanse klassieker is zorgvuldig gebouwd en verkeert in uitstekende staat. De set wordt geleverd inclusief de ori",
+          "location": "Moordrecht",
+          "url": "https://link.marktplaats.nl/m2473854411",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b4eba9e7-50cd-489b-8f64-793cfe253d78?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-05",
+          "days_listed": 11,
+          "seller_name": "TeKoop",
           "source": "marktplaats",
           "is_reserved": false
         }
@@ -37230,25 +37265,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2475606195",
-          "set_number": "10317",
-          "title": "Lego 10317 Land Rover Defender Classic 90 Icons",
-          "price": 175.0,
-          "price_type": "bidding",
-          "current_bid": null,
-          "ask_price": 175.0,
-          "condition_category": "CIB",
-          "description": "Prachtige lego icons set 10317: land rover defender classic 90. De set is in zo goed als nieuwe staat, zorgvuldig opgebouwd en helemaal compleet. Inclusief het originele instructieboekje, de originele",
-          "location": "Kampen",
-          "url": "https://link.marktplaats.nl/m2475606195",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a850c92e-0c54-4e22-bbf9-d71cd1ba8b27?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-10",
-          "days_listed": 6,
-          "seller_name": "L.B.",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2476099213",
           "set_number": "10317",
           "title": "LEGO 10317 Icons Land Rover Classic Defender 90. Nieuw!",
@@ -37268,21 +37284,21 @@
           "is_reserved": false
         },
         {
-          "id": "m2473439467",
+          "id": "m2475606195",
           "set_number": "10317",
-          "title": "Lego landrover classic defender 10317",
-          "price": 240.0,
-          "price_type": "fixed",
+          "title": "Lego 10317 Land Rover Defender Classic 90 Icons",
+          "price": 175.0,
+          "price_type": "bidding",
           "current_bid": null,
-          "ask_price": 240.0,
-          "condition_category": "NIB",
-          "description": "Doos is niet geopend!! Geseald nieuw!!",
-          "location": "Alphen aan den Rijn",
-          "url": "https://link.marktplaats.nl/m2473439467",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/645c43de-14e7-47cf-9af3-98936596f1a1?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-04",
-          "days_listed": 12,
-          "seller_name": "Arie",
+          "ask_price": 175.0,
+          "condition_category": "CIB",
+          "description": "Prachtige lego icons set 10317: land rover defender classic 90. De set is in zo goed als nieuwe staat, zorgvuldig opgebouwd en helemaal compleet. Inclusief het originele instructieboekje, de originele",
+          "location": "Kampen",
+          "url": "https://link.marktplaats.nl/m2475606195",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a850c92e-0c54-4e22-bbf9-d71cd1ba8b27?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-10",
+          "days_listed": 6,
+          "seller_name": "L.B.",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -37302,6 +37318,25 @@
           "date_posted": "2026-12-15",
           "days_listed": 1,
           "seller_name": "Stef",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2473439467",
+          "set_number": "10317",
+          "title": "Lego landrover classic defender 10317",
+          "price": 240.0,
+          "price_type": "fixed",
+          "current_bid": null,
+          "ask_price": 240.0,
+          "condition_category": "NIB",
+          "description": "Doos is niet geopend!! Geseald nieuw!!",
+          "location": "Alphen aan den Rijn",
+          "url": "https://link.marktplaats.nl/m2473439467",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/645c43de-14e7-47cf-9af3-98936596f1a1?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-04",
+          "days_listed": 12,
+          "seller_name": "Arie",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -38885,25 +38920,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2468833908",
-          "set_number": "10321",
-          "title": "Lego Icons 10321 Corvette & 10357 Shelby Cobra 427 S/C Nieuw",
-          "price": 309.0,
-          "price_type": "bidding",
-          "current_bid": null,
-          "ask_price": 309.0,
-          "condition_category": "NIB",
-          "description": "Lego icons 10321 corvette 10357 shelby cobra 427 s/c beiden nieuw in doos 📦!",
-          "location": "Beesd",
-          "url": "https://link.marktplaats.nl/m2468833908",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/59000b2d-c94b-4b90-8e36-34fd77450426?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-11-22",
-          "days_listed": 24,
-          "seller_name": "Leon",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2469271690",
           "set_number": "10321",
           "title": "Lego 10321 icons chevrolet  corvette nieuw",
@@ -38919,6 +38935,25 @@
           "date_posted": "2026-11-23",
           "days_listed": 23,
           "seller_name": "woudenberg",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2468833908",
+          "set_number": "10321",
+          "title": "Lego Icons 10321 Corvette & 10357 Shelby Cobra 427 S/C Nieuw",
+          "price": 309.0,
+          "price_type": "bidding",
+          "current_bid": null,
+          "ask_price": 309.0,
+          "condition_category": "NIB",
+          "description": "Lego icons 10321 corvette 10357 shelby cobra 427 s/c beiden nieuw in doos 📦!",
+          "location": "Beesd",
+          "url": "https://link.marktplaats.nl/m2468833908",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/59000b2d-c94b-4b90-8e36-34fd77450426?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-11-22",
+          "days_listed": 24,
+          "seller_name": "Leon",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -40382,25 +40417,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2458485845",
-          "set_number": "10337",
-          "title": "Lego 10337 - Icons: Lamborghini Countach 5000 Quattrovalvole",
-          "price": 89.95,
-          "price_type": "bidding",
-          "current_bid": null,
-          "ask_price": 89.95,
-          "condition_category": "unknown",
-          "description": "Lego 10337 - icons: lamborghini countach 5000 quattrovalvole incl instructies, reserve onderdelen en doos. Ophalen of verzenden. In het laatste geval zijn de kosten voor de koper. Betaling via tikkie,",
-          "location": "Bunschoten-Spakenburg",
-          "url": "https://link.marktplaats.nl/m2458485845",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/868f245c-b7a3-4448-b5b3-561f719a7d1d?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-10-26",
-          "days_listed": 51,
-          "seller_name": "Janvo",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2457219806",
           "set_number": "10337",
           "title": "Lego 10337 Lamborghini Countach - Nieuw in doos",
@@ -40416,6 +40432,25 @@
           "date_posted": "2026-10-24",
           "days_listed": 53,
           "seller_name": "Boris Rauwerda",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2458485845",
+          "set_number": "10337",
+          "title": "Lego 10337 - Icons: Lamborghini Countach 5000 Quattrovalvole",
+          "price": 89.95,
+          "price_type": "bidding",
+          "current_bid": null,
+          "ask_price": 89.95,
+          "condition_category": "unknown",
+          "description": "Lego 10337 - icons: lamborghini countach 5000 quattrovalvole incl instructies, reserve onderdelen en doos. Ophalen of verzenden. In het laatste geval zijn de kosten voor de koper. Betaling via tikkie,",
+          "location": "Bunschoten-Spakenburg",
+          "url": "https://link.marktplaats.nl/m2458485845",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/868f245c-b7a3-4448-b5b3-561f719a7d1d?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-10-26",
+          "days_listed": 51,
+          "seller_name": "Janvo",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -40617,6 +40652,17 @@
         },
         {
           "log_date": "2026-12-15",
+          "platform": "marktplaats",
+          "set_number": "10337",
+          "listing_id": "m2445361392",
+          "title": "Lamborghini Countach 10337 aangepaste voor- & achterwielen",
+          "price": 18.0,
+          "details": "€18 < 20% of retail €180",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/77f153e9-5033-42af-8e3a-114d7ebaa311?rule=ecg_mp_eps$_82.jpg",
+          "url": "https://link.marktplaats.nl/m2445361392"
+        },
+        {
+          "log_date": "2026-12-16",
           "platform": "marktplaats",
           "set_number": "10337",
           "listing_id": "m2445361392",
@@ -44214,6 +44260,28 @@
           "details": "€15 < 20% of retail €100",
           "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c618ce0e-b931-4a83-b017-dcf0196f050b?rule=ecg_mp_eps$_82.jpg",
           "url": "https://link.marktplaats.nl/m2474808680"
+        },
+        {
+          "log_date": "2026-12-16",
+          "platform": "marktplaats",
+          "set_number": "42000",
+          "listing_id": "m2455161838",
+          "title": "LEGO technic F1 racer: 42000",
+          "price": 15.0,
+          "details": "€15 < 20% of retail €100",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/56992011-61db-4bec-bdb8-1aeee0269899?rule=ecg_mp_eps$_82.jpg",
+          "url": "https://link.marktplaats.nl/m2455161838"
+        },
+        {
+          "log_date": "2026-12-16",
+          "platform": "marktplaats",
+          "set_number": "42000",
+          "listing_id": "m2474808680",
+          "title": "Lego Technic Partij NIEUWE boekjes in de 42000 serie",
+          "price": 15.0,
+          "details": "€15 < 20% of retail €100",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c618ce0e-b931-4a83-b017-dcf0196f050b?rule=ecg_mp_eps$_82.jpg",
+          "url": "https://link.marktplaats.nl/m2474808680"
         }
       ],
       "hot_score_nib": 0,
@@ -46453,25 +46521,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2472844339",
-          "set_number": "42039",
-          "title": "Lego Tecnic 24-uur racewagen 42039",
-          "price": 50.0,
-          "price_type": "bidding",
-          "current_bid": null,
-          "ask_price": 50.0,
-          "condition_category": "CIB",
-          "description": "Keurig gebouwd, compleet met handleiding en als je wilt het lege stickerblad. Er zit ook een bewaarbox bij, voor als je hem in losse onderdelen wilt bewaren.",
-          "location": "Sint-Oedenrode",
-          "url": "https://link.marktplaats.nl/m2472844339",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/404359d5-9c1d-494e-8afa-54aa11a39217?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-02",
-          "days_listed": 14,
-          "seller_name": "Hugo",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2467409443",
           "set_number": "42039",
           "title": "LEGO Technic 42039 24 Uur Raceauto",
@@ -46487,6 +46536,25 @@
           "date_posted": "2026-11-18",
           "days_listed": 28,
           "seller_name": "voskamp",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2472844339",
+          "set_number": "42039",
+          "title": "Lego Tecnic 24-uur racewagen 42039",
+          "price": 50.0,
+          "price_type": "bidding",
+          "current_bid": null,
+          "ask_price": 50.0,
+          "condition_category": "CIB",
+          "description": "Keurig gebouwd, compleet met handleiding en als je wilt het lege stickerblad. Er zit ook een bewaarbox bij, voor als je hem in losse onderdelen wilt bewaren.",
+          "location": "Sint-Oedenrode",
+          "url": "https://link.marktplaats.nl/m2472844339",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/404359d5-9c1d-494e-8afa-54aa11a39217?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-02",
+          "days_listed": 14,
+          "seller_name": "Hugo",
           "source": "marktplaats",
           "is_reserved": false
         }
@@ -48089,25 +48157,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2476133818",
-          "set_number": "42056",
-          "title": "lego porsche 42056 nieuw",
-          "price": 750.0,
-          "price_type": "fixed",
-          "current_bid": null,
-          "ask_price": 750.0,
-          "condition_category": "NIB",
-          "description": "Nieuw verzegeld in originele omdoos prijs vast 750",
-          "location": "Drempt",
-          "url": "https://link.marktplaats.nl/m2476133818",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5489979b-f1da-42bf-8602-cd5c5ed189ad?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-12",
-          "days_listed": 4,
-          "seller_name": "Wurlitzer",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2475307268",
           "set_number": "42056",
           "title": "Lego Super Car 42056 42083 42115 42143 42172 Nieuw in omdoos",
@@ -48123,6 +48172,25 @@
           "date_posted": "2026-12-09",
           "days_listed": 7,
           "seller_name": "Leon",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2476133818",
+          "set_number": "42056",
+          "title": "lego porsche 42056 nieuw",
+          "price": 750.0,
+          "price_type": "fixed",
+          "current_bid": null,
+          "ask_price": 750.0,
+          "condition_category": "NIB",
+          "description": "Nieuw verzegeld in originele omdoos prijs vast 750",
+          "location": "Drempt",
+          "url": "https://link.marktplaats.nl/m2476133818",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5489979b-f1da-42bf-8602-cd5c5ed189ad?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-12",
+          "days_listed": 4,
+          "seller_name": "Wurlitzer",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -50208,25 +50276,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2475307268",
-          "set_number": "42083",
-          "title": "Lego Super Car 42056 42083 42115 42143 42172 Nieuw in omdoos",
-          "price": 2299.0,
-          "price_type": "bidding",
-          "current_bid": null,
-          "ask_price": 2299.0,
-          "condition_category": "unknown",
-          "description": "Lego super cars 42056 porsche 911 gt3 rs €789,- 42083 bugatti chiron €449,- 42115 lamborghini sián fkp 37 €429,- 42143 ferrari daytona sp3 €419,- 42172 ferrari daytona sp3 €29",
-          "location": "Beesd",
-          "url": "https://link.marktplaats.nl/m2475307268",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b5c3c402-9c2a-4582-a6cf-4a66a18a8006?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-09",
-          "days_listed": 7,
-          "seller_name": "Leon",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2475533562",
           "set_number": "42083",
           "title": "Lego Technic 42083 Bugatti Chiron Nieuw Sealed",
@@ -50242,6 +50291,25 @@
           "date_posted": "2026-12-10",
           "days_listed": 6,
           "seller_name": "Orazio",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2475307268",
+          "set_number": "42083",
+          "title": "Lego Super Car 42056 42083 42115 42143 42172 Nieuw in omdoos",
+          "price": 2299.0,
+          "price_type": "bidding",
+          "current_bid": null,
+          "ask_price": 2299.0,
+          "condition_category": "unknown",
+          "description": "Lego super cars 42056 porsche 911 gt3 rs €789,- 42083 bugatti chiron €449,- 42115 lamborghini sián fkp 37 €429,- 42143 ferrari daytona sp3 €419,- 42172 ferrari daytona sp3 €29",
+          "location": "Beesd",
+          "url": "https://link.marktplaats.nl/m2475307268",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b5c3c402-9c2a-4582-a6cf-4a66a18a8006?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-09",
+          "days_listed": 7,
+          "seller_name": "Leon",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -50379,21 +50447,21 @@
           "is_reserved": false
         },
         {
-          "id": "m2476158506",
+          "id": "m2476209036",
           "set_number": "42083",
-          "title": "Lego Technic 42083 Bugatti Chiron - Compleet met doos",
-          "price": 220.0,
-          "price_type": "bidding",
+          "title": "Lego Technic 42083 Bugatti Chiron Nieuw!",
+          "price": 425.0,
+          "price_type": "fixed",
           "current_bid": null,
-          "ask_price": 220.0,
-          "condition_category": "CIB",
-          "description": "Prachtige lego technic bugatti chiron (set 42083).stickers zijn nog niet geplakt en natuurlijk aanwezig. De set is zorgvuldig in elkaar gezet en verkeert in uitstekende staat. Inclusief de originele d",
-          "location": "America",
-          "url": "https://link.marktplaats.nl/m2476158506",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ba88fd55-4f76-4688-8274-202495034a4f?rule=ecg_mp_eps$_82.jpg",
+          "ask_price": 425.0,
+          "condition_category": "NIB",
+          "description": "Wegens inkrimping collectie bied ik de lego technic bugatti chiron aan de set is nieuw en verzegeld en de doos is in perfecte conditie aangezien de set altijd in een omdoos gezeten heeft de prijs is v",
+          "location": "Sint Nicolaasga",
+          "url": "https://link.marktplaats.nl/m2476209036",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/aac49ae9-746d-4880-ae95-3b4fb5f08117?rule=ecg_mp_eps$_82.jpg",
           "date_posted": "2026-12-12",
           "days_listed": 4,
-          "seller_name": "goutier",
+          "seller_name": "Jurjen",
           "source": "marktplaats",
           "is_reserved": false
         }
@@ -50401,6 +50469,17 @@
       "price_too_low_7d": [
         {
           "log_date": "2026-12-15",
+          "platform": "marktplaats",
+          "set_number": "42083",
+          "listing_id": "m2476952880",
+          "title": "LEGO Technic 42083 Bugatti & RB 42206",
+          "price": 55.0,
+          "details": "€55 < 20% of retail €450",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/47c0c05c-22dc-4425-918d-7c864a9927b2?rule=ecg_mp_eps$_82.jpg",
+          "url": "https://link.marktplaats.nl/m2476952880"
+        },
+        {
+          "log_date": "2026-12-16",
           "platform": "marktplaats",
           "set_number": "42083",
           "listing_id": "m2476952880",
@@ -52323,25 +52402,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2474195656",
-          "set_number": "42096",
-          "title": "nieuw lego porsche 911  rsr  set 42096",
-          "price": 150.0,
-          "price_type": "fixed",
-          "current_bid": null,
-          "ask_price": 150.0,
-          "condition_category": "NIB",
-          "description": "Nieuw in doos set 42096 porsche 911 rsr",
-          "location": "Brielle",
-          "url": "https://link.marktplaats.nl/m2474195656",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e0499ca0-0384-419a-accc-82aa7f02f0af?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-09",
-          "days_listed": 7,
-          "seller_name": "bos",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2476601507",
           "set_number": "42096",
           "title": "lego 42096 Porsche 911 RSR technic verzenden + 8,75 euro",
@@ -52357,6 +52417,25 @@
           "date_posted": "2026-12-13",
           "days_listed": 3,
           "seller_name": "breghje",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2474195656",
+          "set_number": "42096",
+          "title": "nieuw lego porsche 911  rsr  set 42096",
+          "price": 150.0,
+          "price_type": "fixed",
+          "current_bid": null,
+          "ask_price": 150.0,
+          "condition_category": "NIB",
+          "description": "Nieuw in doos set 42096 porsche 911 rsr",
+          "location": "Brielle",
+          "url": "https://link.marktplaats.nl/m2474195656",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e0499ca0-0384-419a-accc-82aa7f02f0af?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-09",
+          "days_listed": 7,
+          "seller_name": "bos",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -54604,25 +54683,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2475647374",
-          "set_number": "42110",
-          "title": "lego technic land rover  42110",
-          "price": 135.0,
-          "price_type": "bidding",
-          "current_bid": null,
-          "ask_price": 135.0,
-          "condition_category": "CIB",
-          "description": "Technic land rover nr42110 compleet met boekje en doos",
-          "location": "Zoutelande",
-          "url": "https://link.marktplaats.nl/m2475647374",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f59686a4-91bd-4938-af97-b56d0375ae3d?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-10",
-          "days_listed": 6,
-          "seller_name": "piero",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2476216405",
           "set_number": "42110",
           "title": "LEGO 42110 Technic Land Rover Defender - nieuw",
@@ -54638,6 +54698,25 @@
           "date_posted": "2026-12-12",
           "days_listed": 4,
           "seller_name": "Rob",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2475647374",
+          "set_number": "42110",
+          "title": "lego technic land rover  42110",
+          "price": 135.0,
+          "price_type": "bidding",
+          "current_bid": null,
+          "ask_price": 135.0,
+          "condition_category": "CIB",
+          "description": "Technic land rover nr42110 compleet met boekje en doos",
+          "location": "Zoutelande",
+          "url": "https://link.marktplaats.nl/m2475647374",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f59686a4-91bd-4938-af97-b56d0375ae3d?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-10",
+          "days_listed": 6,
+          "seller_name": "piero",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -54718,25 +54797,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2477105400",
-          "set_number": "42110",
-          "title": "Lego Technic 42110 Land Rover Defender",
-          "price": 125.0,
-          "price_type": "fixed",
-          "current_bid": null,
-          "ask_price": 125.0,
-          "condition_category": "unknown",
-          "description": "Prachtige lego technic land rover defender (set 42110). De set is al uit elkaar gehaald. Let op: de doos ontbreekt en op foto 5 zijn twee groene steentjes vervangen door twee zwarte steentjes. Verder ",
-          "location": "Den Hoorn",
-          "url": "https://link.marktplaats.nl/m2477105400",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b49b4075-f426-4722-846e-5ed4b531f690?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-14",
-          "days_listed": 2,
-          "seller_name": "bali",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2477326102",
           "set_number": "42110",
           "title": "LEGO Technic Land Rover Defender 42110 met doos",
@@ -54756,21 +54816,40 @@
           "is_reserved": false
         },
         {
-          "id": "m2477097000",
+          "id": "m2477105400",
           "set_number": "42110",
-          "title": "LEGO Technic Land Rover Defender 42110 - Compleet",
-          "price": 110.0,
+          "title": "Lego Technic 42110 Land Rover Defender",
+          "price": 125.0,
           "price_type": "fixed",
           "current_bid": null,
-          "ask_price": 110.0,
-          "condition_category": "CIB",
-          "description": "Prachtige lego technic land rover defender (set 42110). De set is zorgvuldig in elkaar gezet, verkeert in uitstekende staat en is compleet inclusief de originele doos. Met werkende versnellingsbak, vi",
-          "location": "Rhoon",
-          "url": "https://link.marktplaats.nl/m2477097000",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c6e3caa3-bef1-4d01-9883-58a465e676a3?rule=ecg_mp_eps$_82.jpg",
+          "ask_price": 125.0,
+          "condition_category": "unknown",
+          "description": "Prachtige lego technic land rover defender (set 42110). De set is al uit elkaar gehaald. Let op: de doos ontbreekt en op foto 5 zijn twee groene steentjes vervangen door twee zwarte steentjes. Verder ",
+          "location": "Den Hoorn",
+          "url": "https://link.marktplaats.nl/m2477105400",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b49b4075-f426-4722-846e-5ed4b531f690?rule=ecg_mp_eps$_82.jpg",
           "date_posted": "2026-12-14",
           "days_listed": 2,
-          "seller_name": "Carel",
+          "seller_name": "bali",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2476424286",
+          "set_number": "42110",
+          "title": "LEGO Technic Land Rover Defender 42110",
+          "price": 95.0,
+          "price_type": "bidding",
+          "current_bid": null,
+          "ask_price": 95.0,
+          "condition_category": "CIB",
+          "description": "Prachtige lego technic land rover defender (setnummer 42110). De set is zorgvuldig in elkaar gezet en verkeert in uitstekende, zo goed als nieuwe conditie. Inclusief het originele instructieboekje maa",
+          "location": "Maastricht",
+          "url": "https://link.marktplaats.nl/m2476424286",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/764b0d63-f69f-4271-9fdb-4e2b57ea9c6b?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-12",
+          "days_listed": 4,
+          "seller_name": "Fudo",
           "source": "marktplaats",
           "is_reserved": false
         }
@@ -54931,6 +55010,17 @@
           "url": "https://link.marktplaats.nl/m2474396186"
         },
         {
+          "log_date": "2026-12-16",
+          "platform": "marktplaats",
+          "set_number": "42110",
+          "listing_id": "m2474396186",
+          "title": "nr. 5094 technic achterbank Land Rover uit set 42110.",
+          "price": 6.0,
+          "details": "€6 < 20% of retail €200",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9a2d2b24-e7ed-4a7d-9b6a-9e1a19be9b94?rule=ecg_mp_eps$_82.jpg",
+          "url": "https://link.marktplaats.nl/m2474396186"
+        },
+        {
           "log_date": "2026-12-09",
           "platform": "marktplaats",
           "set_number": "42110",
@@ -55064,6 +55154,17 @@
         },
         {
           "log_date": "2026-12-15",
+          "platform": "marktplaats",
+          "set_number": "42110",
+          "listing_id": "m2474396429",
+          "title": "nr. 5091, 2 Lego Technic Land Rover stoelen uit set 42110.",
+          "price": 7.5,
+          "details": "€8 < 20% of retail €200",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b11b294f-5fe4-430c-8bc8-264d5c00290a?rule=ecg_mp_eps$_82.jpg",
+          "url": "https://link.marktplaats.nl/m2474396429"
+        },
+        {
+          "log_date": "2026-12-16",
           "platform": "marktplaats",
           "set_number": "42110",
           "listing_id": "m2474396429",
@@ -58402,15 +58503,15 @@
         },
         "marktplaats": {
           "NIB": {
-            "active_count": 15,
+            "active_count": 16,
             "appeared_7d": 15,
-            "sell_price_realistic": 330.0,
-            "p10": 313.6,
-            "p25": 332.5,
+            "sell_price_realistic": 332.5,
+            "p10": 310.0,
+            "p25": 327.25,
             "p50": 350.0,
             "price_buckets": {
               "300-310": 1,
-              "310-320": 2,
+              "310-320": 3,
               "330-340": 2,
               "340-350": 1,
               "350-360": 3,
@@ -58419,9 +58520,9 @@
               "390-400": 1,
               "400-410": 1
             },
-            "disappeared_7d": 15,
-            "total_disappeared": 129,
-            "disappeared_14d": 25,
+            "disappeared_7d": 14,
+            "total_disappeared": 128,
+            "disappeared_14d": 24,
             "disappeared_prior_14d": 25,
             "active_count_14d_ago": 7,
             "listings": [
@@ -58433,6 +58534,15 @@
                 "is_reserved": false,
                 "seller_name": "Ruben",
                 "price_type": "bidding"
+              },
+              {
+                "title": "Lego Technic - Lamborghini Sian - 42115 - NIEUW/ SEALED",
+                "price": 310.0,
+                "url": "https://link.marktplaats.nl/m2476191843",
+                "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a4c16e1e-6751-4a5f-9d32-ab20ea39f979?rule=ecg_mp_eps$_82.jpg",
+                "is_reserved": false,
+                "seller_name": "Hobby",
+                "price_type": "fixed"
               },
               {
                 "title": "LEGO Technic 42115 Lamborghini Sián FKP 37 - Nieuw in doos",
@@ -58569,6 +58679,15 @@
                 "seller_name": "Ruben",
                 "price_type": "bidding",
                 "title": "Lego 42115 nieuw in ongeopende doos",
+                "is_reserved": false
+              },
+              {
+                "price": 310.0,
+                "url": "https://link.marktplaats.nl/m2476191843",
+                "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a4c16e1e-6751-4a5f-9d32-ab20ea39f979?rule=ecg_mp_eps$_82.jpg",
+                "seller_name": "Hobby",
+                "price_type": "fixed",
+                "title": "Lego Technic - Lamborghini Sian - 42115 - NIEUW/ SEALED",
                 "is_reserved": false
               },
               {
@@ -58967,12 +59086,6 @@
               "price": 250.0,
               "url": "https://link.marktplaats.nl/m2476825216",
               "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/89a4f62f-f569-46b8-b108-1b9590ef5c55?rule=ecg_mp_eps$_82.jpg"
-            },
-            {
-              "title": "Lego Technic Lamborghini Sian 42115",
-              "price": 260.0,
-              "url": "https://link.marktplaats.nl/m2474666378",
-              "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/44bdb3b1-4c74-4185-91c3-8c5c33a5089b?rule=ecg_mp_eps$_82.jpg"
             },
             {
               "title": "Lego 42115 Lamborghini Sian",
@@ -59688,7 +59801,7 @@
           "date": "2026-12-14",
           "platform": "marktplaats",
           "condition": "NIB",
-          "sell_price_fast": 323.8,
+          "sell_price_fast": 322.6,
           "sell_price_realistic": 332.5,
           "active_count": 15
         },
@@ -59931,25 +60044,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2476471236",
-          "set_number": "42115",
-          "title": "LEGO Technic 42115 Lamborghini Sián FKP 37",
-          "price": 250.0,
-          "price_type": "bidding",
-          "current_bid": null,
-          "ask_price": 250.0,
-          "condition_category": "CIB",
-          "description": "Lego technic 42115 lamborghini sián – 100% compleet, als nieuw & bouwklaar! 3.696 Onderdelen. Eén iconische supercar. Ben jij klaar voor de uitdaging? Voor de échte lego technic-liefhebber is de l",
-          "location": "Nijverdal",
-          "url": "https://link.marktplaats.nl/m2476471236",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7cf86bdb-2974-42d0-88b8-12e64d0a6b44?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-12",
-          "days_listed": 4,
-          "seller_name": "Jorrit",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2477031531",
           "set_number": "42115",
           "title": "LEGO Technic Lamborghini Sián FKP 37 (42115)",
@@ -59969,21 +60063,40 @@
           "is_reserved": false
         },
         {
-          "id": "m2475307268",
+          "id": "m2476471236",
           "set_number": "42115",
-          "title": "Lego Super Car 42056 42083 42115 42143 42172 Nieuw in omdoos",
-          "price": 2299.0,
+          "title": "LEGO Technic 42115 Lamborghini Sián FKP 37",
+          "price": 250.0,
           "price_type": "bidding",
           "current_bid": null,
-          "ask_price": 2299.0,
-          "condition_category": "unknown",
-          "description": "Lego super cars 42056 porsche 911 gt3 rs €789,- 42083 bugatti chiron €449,- 42115 lamborghini sián fkp 37 €429,- 42143 ferrari daytona sp3 €419,- 42172 ferrari daytona sp3 €29",
-          "location": "Beesd",
-          "url": "https://link.marktplaats.nl/m2475307268",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b5c3c402-9c2a-4582-a6cf-4a66a18a8006?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-09",
-          "days_listed": 7,
-          "seller_name": "Leon",
+          "ask_price": 250.0,
+          "condition_category": "CIB",
+          "description": "Lego technic 42115 lamborghini sián – 100% compleet, als nieuw & bouwklaar! 3.696 Onderdelen. Eén iconische supercar. Ben jij klaar voor de uitdaging? Voor de échte lego technic-liefhebber is de l",
+          "location": "Nijverdal",
+          "url": "https://link.marktplaats.nl/m2476471236",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7cf86bdb-2974-42d0-88b8-12e64d0a6b44?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-12",
+          "days_listed": 4,
+          "seller_name": "Jorrit",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2476710723",
+          "set_number": "42115",
+          "title": "LEGO Technic 42115 Lamborghini Sián FKP 37 - Nieuw in doos",
+          "price": 400.0,
+          "price_type": "fixed",
+          "current_bid": null,
+          "ask_price": 400.0,
+          "condition_category": "NIB",
+          "description": "Te koop aangeboden: de indrukwekkende lego technic 42115 lamborghini sián fkp 37. Deze prachtige set is helemaal nieuw in doos (mib), ongeopend en sealed. Met maar liefst 3696 onderdelen biedt deze sc",
+          "location": "Wassenaar",
+          "url": "https://link.marktplaats.nl/m2476710723",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/542795b8-2ff3-4a26-ba33-4495b6309b0c?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-13",
+          "days_listed": 3,
+          "seller_name": "Lana",
           "source": "marktplaats",
           "is_reserved": false
         }
@@ -60001,7 +60114,7 @@
           "url": "https://link.marktplaats.nl/m2476952880"
         }
       ],
-      "hot_score_nib": 41,
+      "hot_score_nib": 37,
       "hot_score_cib": 28,
       "retirement_indicator": {
         "direction": "down",
@@ -61902,25 +62015,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2476160970",
-          "set_number": "42126",
-          "title": "Lego Technic Ford F-150 Raptor 42126",
-          "price": 80.0,
-          "price_type": "bidding",
-          "current_bid": null,
-          "ask_price": 80.0,
-          "condition_category": "CIB",
-          "description": "Prachtige lego technic ford f-150 raptor (setnummer 42126). De set is zorgvuldig in elkaar gezet en verkeert in uitstekende staat. Het grote voordeel van deze set is dat de stickers nog niet geplakt z",
-          "location": "America",
-          "url": "https://link.marktplaats.nl/m2476160970",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b7f2759e-8660-4215-8fbf-2c8328dd8690?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-12",
-          "days_listed": 4,
-          "seller_name": "goutier",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2476426706",
           "set_number": "42126",
           "title": "Lego Technic Ford F-150 Raptor 42126 - Compleet met boekje",
@@ -61936,6 +62030,25 @@
           "date_posted": "2026-12-12",
           "days_listed": 4,
           "seller_name": "Heijer",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2476160970",
+          "set_number": "42126",
+          "title": "Lego Technic Ford F-150 Raptor 42126",
+          "price": 80.0,
+          "price_type": "bidding",
+          "current_bid": null,
+          "ask_price": 80.0,
+          "condition_category": "CIB",
+          "description": "Prachtige lego technic ford f-150 raptor (setnummer 42126). De set is zorgvuldig in elkaar gezet en verkeert in uitstekende staat. Het grote voordeel van deze set is dat de stickers nog niet geplakt z",
+          "location": "America",
+          "url": "https://link.marktplaats.nl/m2476160970",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b7f2759e-8660-4215-8fbf-2c8328dd8690?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-12",
+          "days_listed": 4,
+          "seller_name": "goutier",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -61978,25 +62091,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2475353201",
-          "set_number": "42126",
-          "title": "LEGO Technic Ford F-150 Raptor - 42126 (met handleiding)",
-          "price": 72.5,
-          "price_type": "bidding",
-          "current_bid": null,
-          "ask_price": 72.5,
-          "condition_category": "CIB",
-          "description": "Te koop aangeboden: de indrukwekkende lego technic ford f-150 raptor (setnummer 42126). De set is in een hele nette staat en zorgvuldig in elkaar gezet. Inclusief de originele handleiding, maar let op",
-          "location": "Rotterdam",
-          "url": "https://link.marktplaats.nl/m2475353201",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d9525f8f-bddf-4dad-9a35-2a8e6bbb43d7?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-09",
-          "days_listed": 7,
-          "seller_name": "William548",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2465675313",
           "set_number": "42126",
           "title": "LEGO Technic 42126 Ford F-150 Raptor",
@@ -62012,6 +62106,25 @@
           "date_posted": "2026-11-14",
           "days_listed": 32,
           "seller_name": "Wiebe",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2475353201",
+          "set_number": "42126",
+          "title": "LEGO Technic Ford F-150 Raptor - 42126 (met handleiding)",
+          "price": 72.5,
+          "price_type": "bidding",
+          "current_bid": null,
+          "ask_price": 72.5,
+          "condition_category": "CIB",
+          "description": "Te koop aangeboden: de indrukwekkende lego technic ford f-150 raptor (setnummer 42126). De set is in een hele nette staat en zorgvuldig in elkaar gezet. Inclusief de originele handleiding, maar let op",
+          "location": "Rotterdam",
+          "url": "https://link.marktplaats.nl/m2475353201",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d9525f8f-bddf-4dad-9a35-2a8e6bbb43d7?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-09",
+          "days_listed": 7,
+          "seller_name": "William548",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -63016,34 +63129,25 @@
             ]
           },
           "CIB": {
-            "active_count": 11,
+            "active_count": 10,
             "appeared_7d": 3,
             "sell_price_realistic": 60.0,
             "p10": 50.0,
-            "p25": 52.5,
-            "p50": 60.0,
+            "p25": 56.0,
+            "p50": 62.5,
             "price_buckets": {
-              "50-60": 5,
+              "50-60": 4,
               "60-70": 2,
               "80-90": 1,
               "90-100": 2,
               "100-110": 1
             },
             "disappeared_7d": 3,
-            "total_disappeared": 74,
-            "disappeared_14d": 13,
+            "total_disappeared": 75,
+            "disappeared_14d": 14,
             "disappeared_prior_14d": 13,
             "active_count_14d_ago": 13,
             "listings": [
-              {
-                "title": "LEGO Technic 42127 The Batman – Batmobile (Gebouwd)",
-                "price": 50.0,
-                "url": "https://link.marktplaats.nl/m2463471663",
-                "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6c4f65ec-1d36-40ee-aab5-6cce9d25d5ae?rule=ecg_mp_eps$_82.jpg",
-                "is_reserved": false,
-                "seller_name": "rk",
-                "price_type": "bidding"
-              },
               {
                 "title": "Lego Technic Batmobile 42127",
                 "price": 50.0,
@@ -63138,15 +63242,6 @@
             "listings_all": [
               {
                 "price": 50.0,
-                "url": "https://link.marktplaats.nl/m2463471663",
-                "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6c4f65ec-1d36-40ee-aab5-6cce9d25d5ae?rule=ecg_mp_eps$_82.jpg",
-                "seller_name": "rk",
-                "price_type": "bidding",
-                "title": "LEGO Technic 42127 The Batman – Batmobile (Gebouwd)",
-                "is_reserved": false
-              },
-              {
-                "price": 50.0,
                 "url": "https://link.marktplaats.nl/m2470834078",
                 "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/727f98ae-c550-4103-ab59-6a05bea5f5c1?rule=ecg_mp_eps$_82.jpg",
                 "seller_name": "Jorrit Snoek",
@@ -63238,12 +63333,6 @@
             ]
           },
           "unknown_listings": [
-            {
-              "title": "Lego Dc -   The Batman - Batmobile Bouwstenen Multicolor",
-              "price": 26.99,
-              "url": "https://link.marktplaats.nl/a1534267597",
-              "image_url": "https://admarkt-cdn.marktplaats.com/api/v1/icas-mp-pro-admarkt/images/4a/4a93bd5e-3d50-4b85-ab2d-9549f9427bb9?rule=eps_82.JPG"
-            },
             {
               "title": "Batman Batmobile lego set 42127",
               "price": 70.0,
@@ -64195,25 +64284,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2469282464",
-          "set_number": "42127",
-          "title": "LEGO Technic The Batman Batmobile 42127 - Zo goed als nieuw",
-          "price": 100.0,
-          "price_type": "bidding",
-          "current_bid": null,
-          "ask_price": 100.0,
-          "condition_category": "CIB",
-          "description": "Te koop: lego technic the batman batmobile (setnummer 42127). Deze indrukwekkende set is zo goed als nieuw en compleet met alle onderdelen, inclusief de originele bouwinstructies. Bouw je eigen gedeta",
-          "location": "Ridderkerk",
-          "url": "https://link.marktplaats.nl/m2469282464",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1b117031-9936-435f-885d-7d9ac68c5d2b?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-11-23",
-          "days_listed": 23,
-          "seller_name": "Jordy",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2455105046",
           "set_number": "42127",
           "title": "LEGO Technic The Batman Batmobile 42127",
@@ -64229,6 +64299,25 @@
           "date_posted": "2026-10-18",
           "days_listed": 59,
           "seller_name": "Menno&Chantal",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2469282464",
+          "set_number": "42127",
+          "title": "LEGO Technic The Batman Batmobile 42127 - Zo goed als nieuw",
+          "price": 100.0,
+          "price_type": "bidding",
+          "current_bid": null,
+          "ask_price": 100.0,
+          "condition_category": "CIB",
+          "description": "Te koop: lego technic the batman batmobile (setnummer 42127). Deze indrukwekkende set is zo goed als nieuw en compleet met alle onderdelen, inclusief de originele bouwinstructies. Bouw je eigen gedeta",
+          "location": "Ridderkerk",
+          "url": "https://link.marktplaats.nl/m2469282464",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1b117031-9936-435f-885d-7d9ac68c5d2b?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-11-23",
+          "days_listed": 23,
+          "seller_name": "Jordy",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -66520,6 +66609,25 @@
           "is_reserved": false
         },
         {
+          "id": "m2477124666",
+          "set_number": "42128",
+          "title": "LEGO Technic Zware Takelwagen (42128)",
+          "price": 95.0,
+          "price_type": "fixed",
+          "current_bid": null,
+          "ask_price": 95.0,
+          "condition_category": "CIB",
+          "description": "Prachtige lego technic zware takelwagen (setnummer 42128). De set is in goede en nette staat, inclusief de originele instructieboekjes. Let op: de originele doos is niet aanwezig. Ideaal voor de echte",
+          "location": "Mijdrecht",
+          "url": "https://link.marktplaats.nl/m2477124666",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d19d62f8-ed3b-439c-a2fb-4b6e57c91c51?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-14",
+          "days_listed": 2,
+          "seller_name": "Eric",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
           "id": "m2474797196",
           "set_number": "42128",
           "title": "Lego Technic Robuuste sleepwagen (42128) Nieuw",
@@ -66554,25 +66662,6 @@
           "date_posted": "2026-12-06",
           "days_listed": 10,
           "seller_name": "lieke",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
-          "id": "m2477124666",
-          "set_number": "42128",
-          "title": "LEGO Technic Zware Takelwagen (42128)",
-          "price": 95.0,
-          "price_type": "fixed",
-          "current_bid": null,
-          "ask_price": 95.0,
-          "condition_category": "CIB",
-          "description": "Prachtige lego technic zware takelwagen (setnummer 42128). De set is in goede en nette staat, inclusief de originele instructieboekjes. Let op: de originele doos is niet aanwezig. Ideaal voor de echte",
-          "location": "Mijdrecht",
-          "url": "https://link.marktplaats.nl/m2477124666",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d19d62f8-ed3b-439c-a2fb-4b6e57c91c51?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-14",
-          "days_listed": 2,
-          "seller_name": "Eric",
           "source": "marktplaats",
           "is_reserved": false
         }
@@ -69280,13 +69369,14 @@
         },
         "marktplaats": {
           "NIB": {
-            "active_count": 8,
-            "appeared_7d": 6,
+            "active_count": 9,
+            "appeared_7d": 7,
             "sell_price_realistic": 335.0,
-            "p10": 300.0,
-            "p25": 311.25,
-            "p50": 332.5,
+            "p10": 298.0,
+            "p25": 300.0,
+            "p50": 325.0,
             "price_buckets": {
+              "290-300": 1,
               "300-310": 2,
               "310-320": 1,
               "320-330": 1,
@@ -69300,6 +69390,15 @@
             "disappeared_prior_14d": 26,
             "active_count_14d_ago": 8,
             "listings": [
+              {
+                "title": "LEGO 42143 Ferrari Daytona SP3 - Nieuw & OVP",
+                "price": 290.0,
+                "url": "https://link.marktplaats.nl/m2477551228",
+                "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/799e0f3c-9a52-4bd4-b3ae-37758ae992bd?rule=ecg_mp_eps$_82.jpg",
+                "is_reserved": false,
+                "seller_name": "Clock",
+                "price_type": "fixed"
+              },
               {
                 "title": "Lego Ferrari Daytona SP3 #42143",
                 "price": 300.0,
@@ -69375,6 +69474,15 @@
             ],
             "listings_all": [
               {
+                "price": 290.0,
+                "url": "https://link.marktplaats.nl/m2477551228",
+                "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/799e0f3c-9a52-4bd4-b3ae-37758ae992bd?rule=ecg_mp_eps$_82.jpg",
+                "seller_name": "Clock",
+                "price_type": "fixed",
+                "title": "LEGO 42143 Ferrari Daytona SP3 - Nieuw & OVP",
+                "is_reserved": false
+              },
+              {
                 "price": 300.0,
                 "url": "https://link.marktplaats.nl/m2476738539",
                 "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ca88f51a-213f-4104-a4f7-e6aa84b328ea?rule=ecg_mp_eps$_82.jpg",
@@ -69449,14 +69557,14 @@
             ]
           },
           "CIB": {
-            "active_count": 15,
+            "active_count": 14,
             "appeared_7d": 15,
             "sell_price_realistic": 250.0,
-            "p10": 200.0,
-            "p25": 215.0,
-            "p50": 240.0,
+            "p10": 203.0,
+            "p25": 221.25,
+            "p50": 245.0,
             "price_buckets": {
-              "200-210": 3,
+              "200-210": 2,
               "210-220": 1,
               "220-230": 3,
               "240-250": 1,
@@ -69466,9 +69574,9 @@
               "320-330": 1,
               "330-340": 1
             },
-            "disappeared_7d": 14,
-            "total_disappeared": 163,
-            "disappeared_14d": 20,
+            "disappeared_7d": 15,
+            "total_disappeared": 164,
+            "disappeared_14d": 21,
             "disappeared_prior_14d": 19,
             "active_count_14d_ago": 11,
             "listings": [
@@ -69488,15 +69596,6 @@
                 "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a785e15e-8673-4764-b3b9-7317c1fbfe1d?rule=ecg_mp_eps$_82.jpg",
                 "is_reserved": false,
                 "seller_name": "steef",
-                "price_type": "bidding"
-              },
-              {
-                "title": "Lego Ferrari Daytona SP3",
-                "price": 200.0,
-                "url": "https://link.marktplaats.nl/m2477068214",
-                "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7e4f02de-a452-4172-b182-8c4f53218606?rule=ecg_mp_eps$_82.jpg",
-                "is_reserved": false,
-                "seller_name": "Lucas",
                 "price_type": "bidding"
               },
               {
@@ -69625,15 +69724,6 @@
                 "seller_name": "steef",
                 "price_type": "bidding",
                 "title": "Lego Technic Ferrari Daytona SP3 (42143)",
-                "is_reserved": false
-              },
-              {
-                "price": 200.0,
-                "url": "https://link.marktplaats.nl/m2477068214",
-                "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7e4f02de-a452-4172-b182-8c4f53218606?rule=ecg_mp_eps$_82.jpg",
-                "seller_name": "Lucas",
-                "price_type": "bidding",
-                "title": "Lego Ferrari Daytona SP3",
                 "is_reserved": false
               },
               {
@@ -69754,7 +69844,7 @@
               "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/73ad3788-5fd1-4599-98d7-a3a90f08fce2?rule=ecg_mp_eps$_82.jpg"
             },
             {
-              "title": "LEGO 42143 - Technic - Ferrari Daytona SP3 - 3778 stuks -",
+              "title": "LEGO 42143 Technic Ferrari Daytona SP3 - Bouwpakket - 3778",
               "price": 339.5,
               "url": "https://link.marktplaats.nl/a1511421507",
               "image_url": "https://admarkt-cdn.marktplaats.com/api/v1/icas-mp-pro-admarkt/images/7f/7fec19a4-4414-4b23-b96c-fa35e3523398?rule=eps_82.JPG"
@@ -70469,15 +70559,15 @@
           "condition": "NIB",
           "sell_price_fast": 309.0,
           "sell_price_realistic": 337.5,
-          "active_count": 8
+          "active_count": 9
         },
         {
           "date": "2026-12-14",
           "platform": "marktplaats",
           "condition": "CIB",
-          "sell_price_fast": 208.0,
+          "sell_price_fast": 212.0,
           "sell_price_realistic": 250.0,
-          "active_count": 15
+          "active_count": 14
         }
       ],
       "mp_listings": [
@@ -70558,25 +70648,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2475613394",
-          "set_number": "42143",
-          "title": "LEGO Technic Ferrari Daytona SP3 (42143)",
-          "price": 200.0,
-          "price_type": "fixed",
-          "current_bid": null,
-          "ask_price": 200.0,
-          "condition_category": "CIB",
-          "description": "Prachtige lego technic ferrari daytona sp3 (setnummer 42143) in uitstekende conditie. Deze indrukwekkende set is zorgvuldig gebouwd en komt inclusief de originele instructieboeken en het informatieve ",
-          "location": "Simpelveld",
-          "url": "https://link.marktplaats.nl/m2475613394",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/0ecf1bec-d2ee-4f03-a399-12411b8df120?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-10",
-          "days_listed": 6,
-          "seller_name": "BeeHappy",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2476420644",
           "set_number": "42143",
           "title": "Lego 42143 Ferrari",
@@ -70592,6 +70663,25 @@
           "date_posted": "2026-12-12",
           "days_listed": 4,
           "seller_name": "actie",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2475613394",
+          "set_number": "42143",
+          "title": "LEGO Technic Ferrari Daytona SP3 (42143)",
+          "price": 200.0,
+          "price_type": "fixed",
+          "current_bid": null,
+          "ask_price": 200.0,
+          "condition_category": "CIB",
+          "description": "Prachtige lego technic ferrari daytona sp3 (setnummer 42143) in uitstekende conditie. Deze indrukwekkende set is zorgvuldig gebouwd en komt inclusief de originele instructieboeken en het informatieve ",
+          "location": "Simpelveld",
+          "url": "https://link.marktplaats.nl/m2475613394",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/0ecf1bec-d2ee-4f03-a399-12411b8df120?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-10",
+          "days_listed": 6,
+          "seller_name": "BeeHappy",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -70674,7 +70764,7 @@
         {
           "id": "a1511421507",
           "set_number": "42143",
-          "title": "LEGO 42143 - Technic - Ferrari Daytona SP3 - 3778 stuks -",
+          "title": "LEGO 42143 Technic Ferrari Daytona SP3 - Bouwpakket - 3778",
           "price": 339.5,
           "price_type": "fixed",
           "current_bid": null,
@@ -70748,21 +70838,21 @@
           "is_reserved": false
         },
         {
-          "id": "m2476163134",
+          "id": "m2477551228",
           "set_number": "42143",
-          "title": "Lego Technic Ferrari Daytona SP3 (42143)",
-          "price": 200.0,
-          "price_type": "bidding",
+          "title": "LEGO 42143 Ferrari Daytona SP3 - Nieuw & OVP",
+          "price": 290.0,
+          "price_type": "fixed",
           "current_bid": null,
-          "ask_price": 200.0,
-          "condition_category": "CIB",
-          "description": "Prachtige lego technic ferrari daytona sp3 set (setnummer 42143). De set is in zo goed als nieuwe staat en wordt geleverd inclusief de originele doos en boekjes. Een fantastisch en gedetailleerd bouwp",
-          "location": "Almere",
-          "url": "https://link.marktplaats.nl/m2476163134",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a785e15e-8673-4764-b3b9-7317c1fbfe1d?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-12",
-          "days_listed": 4,
-          "seller_name": "steef",
+          "ask_price": 290.0,
+          "condition_category": "NIB",
+          "description": "Ik verkoop dit indrukwekkende lego technic model van de ferrari daytona sp3. De set is helemaal nieuw en zit nog in de ongeopende originele verpakking. Modelnummer: 42143 aantal onderdelen: 3778 leeft",
+          "location": "Tzummarum",
+          "url": "https://link.marktplaats.nl/m2477551228",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/799e0f3c-9a52-4bd4-b3ae-37758ae992bd?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-16",
+          "days_listed": 0,
+          "seller_name": "Clock",
           "source": "marktplaats",
           "is_reserved": false
         }
@@ -70824,12 +70914,12 @@
           "url": "https://link.marktplaats.nl/m2472078470"
         }
       ],
-      "hot_score_nib": 69,
-      "hot_score_cib": 22,
+      "hot_score_nib": 65,
+      "hot_score_cib": 24,
       "retirement_indicator": {
         "direction": "down",
-        "pct": 13,
-        "annual_return_pct": -12.9
+        "pct": 14,
+        "annual_return_pct": -13.8
       },
       "deals": [
         {
@@ -70841,8 +70931,8 @@
           "title": "LEGO Technic Ferrari Daytona SP3 (42143)",
           "is_reserved": false,
           "condition": "CIB",
-          "p50": 260.0,
-          "market_value": 234.0,
+          "p50": 262.0,
+          "market_value": 236.0,
           "discount_pct": 15,
           "is_trader": false,
           "seller_count": 2,
@@ -70857,27 +70947,11 @@
           "title": "Lego Technic Ferrari Daytona SP3 (42143)",
           "is_reserved": false,
           "condition": "CIB",
-          "p50": 260.0,
-          "market_value": 234.0,
+          "p50": 262.0,
+          "market_value": 236.0,
           "discount_pct": 15,
           "is_trader": false,
           "seller_count": 1,
-          "category": "steal"
-        },
-        {
-          "price": 200.0,
-          "url": "https://link.marktplaats.nl/m2477068214",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7e4f02de-a452-4172-b182-8c4f53218606?rule=ecg_mp_eps$_82.jpg",
-          "seller_name": "Lucas",
-          "price_type": "bidding",
-          "title": "Lego Ferrari Daytona SP3",
-          "is_reserved": false,
-          "condition": "CIB",
-          "p50": 260.0,
-          "market_value": 234.0,
-          "discount_pct": 15,
-          "is_trader": false,
-          "seller_count": 3,
           "category": "steal"
         }
       ],
@@ -71847,15 +71921,15 @@
           "CIB": {
             "active_count": 19,
             "appeared_7d": 7,
-            "sell_price_realistic": 110.0,
-            "p10": 84.0,
-            "p25": 92.5,
+            "sell_price_realistic": 105.0,
+            "p10": 83.2,
+            "p25": 87.5,
             "p50": 100.0,
             "price_buckets": {
               "70-80": 1,
-              "80-90": 3,
+              "80-90": 4,
               "90-100": 3,
-              "100-110": 6,
+              "100-110": 5,
               "110-120": 1,
               "120-130": 3,
               "140-150": 2
@@ -71882,6 +71956,15 @@
                 "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/86b03439-7bee-4332-9f2c-a89f4fce1019?rule=ecg_mp_eps$_82.jpg",
                 "is_reserved": false,
                 "seller_name": "Theunis Bekkema",
+                "price_type": "bidding"
+              },
+              {
+                "title": "LEGO Technic PEUGEOT 9X8 24H Le Mans Hybrid Hypercar",
+                "price": 84.0,
+                "url": "https://link.marktplaats.nl/m2466024466",
+                "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ccd50161-7445-4b62-93e9-b04efccd9bd3?rule=ecg_mp_eps$_82.jpg",
+                "is_reserved": false,
+                "seller_name": "karel",
                 "price_type": "bidding"
               },
               {
@@ -71928,15 +72011,6 @@
                 "is_reserved": false,
                 "seller_name": "poppelaars",
                 "price_type": "bidding"
-              },
-              {
-                "title": "Lego 42156 PEUGEOT 9X8 24H Le Mans Hybrid Hypercar",
-                "price": 100.0,
-                "url": "https://link.marktplaats.nl/m2469972946",
-                "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d8343c89-7d68-4608-8880-fa0200526199?rule=ecg_mp_eps$_82.jpg",
-                "is_reserved": false,
-                "seller_name": "Geert Schaerlaeken",
-                "price_type": "fixed"
               },
               {
                 "title": "Lego 42156 Technic Peugeot 9X8 24H Le Mans Hybrid Hypercar",
@@ -72058,6 +72132,15 @@
                 "is_reserved": false
               },
               {
+                "price": 84.0,
+                "url": "https://link.marktplaats.nl/m2466024466",
+                "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ccd50161-7445-4b62-93e9-b04efccd9bd3?rule=ecg_mp_eps$_82.jpg",
+                "seller_name": "karel",
+                "price_type": "bidding",
+                "title": "LEGO Technic PEUGEOT 9X8 24H Le Mans Hybrid Hypercar",
+                "is_reserved": false
+              },
+              {
                 "price": 85.0,
                 "url": "https://link.marktplaats.nl/m2471728758",
                 "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6a033219-49c8-4b5d-9b19-b04cc56e9f5a?rule=ecg_mp_eps$_82.jpg",
@@ -72100,15 +72183,6 @@
                 "seller_name": "poppelaars",
                 "price_type": "bidding",
                 "title": "lego. Peugeot nr 42156.",
-                "is_reserved": false
-              },
-              {
-                "price": 100.0,
-                "url": "https://link.marktplaats.nl/m2469972946",
-                "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d8343c89-7d68-4608-8880-fa0200526199?rule=ecg_mp_eps$_82.jpg",
-                "seller_name": "Geert Schaerlaeken",
-                "price_type": "fixed",
-                "title": "Lego 42156 PEUGEOT 9X8 24H Le Mans Hybrid Hypercar",
                 "is_reserved": false
               },
               {
@@ -73037,25 +73111,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2471834413",
-          "set_number": "42156",
-          "title": "T.k.a. Lego Technic Peugeot 9x8 24h Le Mans 42156",
-          "price": 165.0,
-          "price_type": "fixed",
-          "current_bid": null,
-          "ask_price": 165.0,
-          "condition_category": "NIB",
-          "description": "T.k.a. Lego 42156 peugeot 9x8 24h le mans in dichte en gesealde omdoos.",
-          "location": "Maarssen",
-          "url": "https://link.marktplaats.nl/m2471834413",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/39155001-0e8f-4a8d-b0ca-e4ec09876c14?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-11-30",
-          "days_listed": 16,
-          "seller_name": "Jack",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2475960699",
           "set_number": "42156",
           "title": "LEGO Technic 42156 Peugeot 9X8 24H Le Mans",
@@ -73071,6 +73126,25 @@
           "date_posted": "2026-12-11",
           "days_listed": 5,
           "seller_name": "Teun",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2471834413",
+          "set_number": "42156",
+          "title": "T.k.a. Lego Technic Peugeot 9x8 24h Le Mans 42156",
+          "price": 165.0,
+          "price_type": "fixed",
+          "current_bid": null,
+          "ask_price": 165.0,
+          "condition_category": "NIB",
+          "description": "T.k.a. Lego 42156 peugeot 9x8 24h le mans in dichte en gesealde omdoos.",
+          "location": "Maarssen",
+          "url": "https://link.marktplaats.nl/m2471834413",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/39155001-0e8f-4a8d-b0ca-e4ec09876c14?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-11-30",
+          "days_listed": 16,
+          "seller_name": "Jack",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -73113,25 +73187,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2472407776",
-          "set_number": "42156",
-          "title": "Lego 42156 Peugeot 9x8 24h Le Mans",
-          "price": 85.0,
-          "price_type": "bidding",
-          "current_bid": null,
-          "ask_price": 85.0,
-          "condition_category": "CIB",
-          "description": "Te koop, lego 42156 peugeot 9x8 24h le mans. Set is eenmaal opgebouwd, en heeft in een vitrinekast gestaan. Mag weg ivm ruimtebrek. Compleet met doos en instructieboekje.",
-          "location": "Veere",
-          "url": "https://link.marktplaats.nl/m2472407776",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/aecc7bf6-b0c7-4c1a-ba3c-2ebac4cd85d5?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-01",
-          "days_listed": 15,
-          "seller_name": "Daniel",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2471793436",
           "set_number": "42156",
           "title": "LEGO Technic 24 Le Mans Peugeot 9x8 set 42156",
@@ -73147,6 +73202,25 @@
           "date_posted": "2026-11-30",
           "days_listed": 16,
           "seller_name": "Bryan van Loon",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2472407776",
+          "set_number": "42156",
+          "title": "Lego 42156 Peugeot 9x8 24h Le Mans",
+          "price": 85.0,
+          "price_type": "bidding",
+          "current_bid": null,
+          "ask_price": 85.0,
+          "condition_category": "CIB",
+          "description": "Te koop, lego 42156 peugeot 9x8 24h le mans. Set is eenmaal opgebouwd, en heeft in een vitrinekast gestaan. Mag weg ivm ruimtebrek. Compleet met doos en instructieboekje.",
+          "location": "Veere",
+          "url": "https://link.marktplaats.nl/m2472407776",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/aecc7bf6-b0c7-4c1a-ba3c-2ebac4cd85d5?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-01",
+          "days_listed": 15,
+          "seller_name": "Daniel",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -73189,25 +73263,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2476304468",
-          "set_number": "42156",
-          "title": "LEGO Technic 42156 Peugeot 9X8 24h Le Mans Hybrid Hypercar",
-          "price": 169.0,
-          "price_type": "fixed",
-          "current_bid": null,
-          "ask_price": 169.0,
-          "condition_category": "NIB",
-          "description": "Prachtige lego technic set van de peugeot 9x8 24h le mans hybrid hypercar (setnummer 42156). De doos is nog nieuw, ongeopend en factory sealed. Een fantastisch bouwproject voor de liefhebber van techn",
-          "location": "Bocholtz",
-          "url": "https://link.marktplaats.nl/m2476304468",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ea6f34d3-ba18-4cc1-a4ab-988dd0c7d6a1?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-12",
-          "days_listed": 4,
-          "seller_name": "Jacqueline",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2471102885",
           "set_number": "42156",
           "title": "Lego Technic 42156 Peugeot 9X8 24H Le Mans Hybride",
@@ -73223,6 +73278,25 @@
           "date_posted": "2026-12-12",
           "days_listed": 4,
           "seller_name": "Ben",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2476304468",
+          "set_number": "42156",
+          "title": "LEGO Technic 42156 Peugeot 9X8 24h Le Mans Hybrid Hypercar",
+          "price": 169.0,
+          "price_type": "fixed",
+          "current_bid": null,
+          "ask_price": 169.0,
+          "condition_category": "NIB",
+          "description": "Prachtige lego technic set van de peugeot 9x8 24h le mans hybrid hypercar (setnummer 42156). De doos is nog nieuw, ongeopend en factory sealed. Een fantastisch bouwproject voor de liefhebber van techn",
+          "location": "Bocholtz",
+          "url": "https://link.marktplaats.nl/m2476304468",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ea6f34d3-ba18-4cc1-a4ab-988dd0c7d6a1?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-12",
+          "days_listed": 4,
+          "seller_name": "Jacqueline",
           "source": "marktplaats",
           "is_reserved": false
         }
@@ -76941,6 +77015,17 @@
           "url": "https://link.marktplaats.nl/m2469490390"
         },
         {
+          "log_date": "2026-12-16",
+          "platform": "marktplaats",
+          "set_number": "42170",
+          "listing_id": "m2469490390",
+          "title": "LEGO Technic 42170 Kawasaki Ninja H2R Bouwinstructies",
+          "price": 15.0,
+          "details": "€15 < 20% of retail €180",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4b5fa890-9591-4fef-9873-00657da44748?rule=ecg_mp_eps$_82.jpg",
+          "url": "https://link.marktplaats.nl/m2469490390"
+        },
+        {
           "log_date": "2026-12-14",
           "platform": "marktplaats",
           "set_number": "42170",
@@ -76953,6 +77038,17 @@
         },
         {
           "log_date": "2026-12-15",
+          "platform": "marktplaats",
+          "set_number": "42170",
+          "listing_id": "m2468963021",
+          "title": "LEGO Technic Kawasaki Ninja H2R Motorfiets 42170",
+          "price": 27.5,
+          "details": "€28 < 20% of retail €180",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a2dfe84d-9635-43c6-9bd3-a99a65837da4?rule=ecg_mp_eps$_82.jpg",
+          "url": "https://link.marktplaats.nl/m2468963021"
+        },
+        {
+          "log_date": "2026-12-16",
           "platform": "marktplaats",
           "set_number": "42170",
           "listing_id": "m2468963021",
@@ -77106,6 +77202,17 @@
           "url": "https://link.marktplaats.nl/m2477384144"
         },
         {
+          "log_date": "2026-12-16",
+          "platform": "marktplaats",
+          "set_number": "42170",
+          "listing_id": "m2477384144",
+          "title": "LEGO Technic Kawasaki Ninja H2R (42170)",
+          "price": 30.0,
+          "details": "€30 < 20% of retail €180",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4ae88260-3fd3-4418-942b-d0a48429bc60?rule=ecg_mp_eps$_82.jpg",
+          "url": "https://link.marktplaats.nl/m2477384144"
+        },
+        {
           "log_date": "2026-12-09",
           "platform": "marktplaats",
           "set_number": "42170",
@@ -77239,6 +77346,17 @@
         },
         {
           "log_date": "2026-12-15",
+          "platform": "marktplaats",
+          "set_number": "42170",
+          "listing_id": "m2465350171",
+          "title": "Lego Technic Kawasaki Ninja H2R (42170)",
+          "price": 35.0,
+          "details": "€35 < 20% of retail €180",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9681e5e6-f283-45d6-b46d-9063557ad9ad?rule=ecg_mp_eps$_82.jpg",
+          "url": "https://link.marktplaats.nl/m2465350171"
+        },
+        {
+          "log_date": "2026-12-16",
           "platform": "marktplaats",
           "set_number": "42170",
           "listing_id": "m2465350171",
@@ -79042,25 +79160,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2466938838",
-          "set_number": "42171",
-          "title": "LEGO Technic Mercedes-AMG F1 W14 E Performance – 42171",
-          "price": 75.0,
-          "price_type": "bidding",
-          "current_bid": null,
-          "ask_price": 75.0,
-          "condition_category": "CIB",
-          "description": "Te koop wegens beëindigen hobby. Lego technic mercedes-amg f1 w14 e performance – 42171 zorgvuldig gebouwd door een volwassen verzamelaar en altijd stofvrij in een vitrinekast gestaan. Worden geleverd",
-          "location": "Houten",
-          "url": "https://link.marktplaats.nl/m2466938838",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/158c28e6-8e23-46e7-981f-377820389cdf?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-10",
-          "days_listed": 6,
-          "seller_name": "van den Haak",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2476662769",
           "set_number": "42171",
           "title": "Lego 42171 mercedes incl. ophangbeugel",
@@ -79076,6 +79175,25 @@
           "date_posted": "2026-12-13",
           "days_listed": 3,
           "seller_name": "Wilco",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2466938838",
+          "set_number": "42171",
+          "title": "LEGO Technic Mercedes-AMG F1 W14 E Performance – 42171",
+          "price": 75.0,
+          "price_type": "bidding",
+          "current_bid": null,
+          "ask_price": 75.0,
+          "condition_category": "CIB",
+          "description": "Te koop wegens beëindigen hobby. Lego technic mercedes-amg f1 w14 e performance – 42171 zorgvuldig gebouwd door een volwassen verzamelaar en altijd stofvrij in een vitrinekast gestaan. Worden geleverd",
+          "location": "Houten",
+          "url": "https://link.marktplaats.nl/m2466938838",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/158c28e6-8e23-46e7-981f-377820389cdf?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-10",
+          "days_listed": 6,
+          "seller_name": "van den Haak",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -79156,25 +79274,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2474228176",
-          "set_number": "42171",
-          "title": "LEGO Technic Mercedes-AMG F1 W14 - 42171",
-          "price": 129.95,
-          "price_type": "fixed",
-          "current_bid": null,
-          "ask_price": 129.95,
-          "condition_category": "unknown",
-          "description": "Van dit artikel is de voorraad nog: 1 bezoek onze website voor de actuele voorraad! Alle producten zijn door ons persoonlijk nagekeken en gecontroleerd en origineel van lego wij verkopen alleen comple",
-          "location": "Veenendaal",
-          "url": "https://link.marktplaats.nl/m2474228176",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/08872843-2cd7-4afc-9ad0-f61c08e1f411?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-06",
-          "days_listed": 10,
-          "seller_name": "Ik Willem Nu",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2475126367",
           "set_number": "42171",
           "title": "LEGO Technic Mercedes-AMG F1 42171 - nieuw - sealed",
@@ -79190,6 +79289,25 @@
           "date_posted": "2026-12-09",
           "days_listed": 7,
           "seller_name": "Kraan",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2474228176",
+          "set_number": "42171",
+          "title": "LEGO Technic Mercedes-AMG F1 W14 - 42171",
+          "price": 129.95,
+          "price_type": "fixed",
+          "current_bid": null,
+          "ask_price": 129.95,
+          "condition_category": "unknown",
+          "description": "Van dit artikel is de voorraad nog: 1 bezoek onze website voor de actuele voorraad! Alle producten zijn door ons persoonlijk nagekeken en gecontroleerd en origineel van lego wij verkopen alleen comple",
+          "location": "Veenendaal",
+          "url": "https://link.marktplaats.nl/m2474228176",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/08872843-2cd7-4afc-9ad0-f61c08e1f411?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-06",
+          "days_listed": 10,
+          "seller_name": "Ik Willem Nu",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -81019,25 +81137,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2467984550",
-          "set_number": "42172",
-          "title": "LEGO Technic McLaren P1 42172 – Compleet",
-          "price": 265.0,
-          "price_type": "bidding",
-          "current_bid": null,
-          "ask_price": 265.0,
-          "condition_category": "CIB",
-          "description": "Lego technic mclaren p1 (42172) – compleet met doos vraagprijs: € 265 te koop aangeboden: de indrukwekkende lego technic mclaren p1 (42172). Een prachtig gedetailleerd schaalmodel uit de exclusie",
-          "location": "Hazerswoude-Rijndijk",
-          "url": "https://link.marktplaats.nl/m2467984550",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b1e6c250-a41d-4967-b09f-22dbdce082a0?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-07",
-          "days_listed": 9,
-          "seller_name": "Tim",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2477434225",
           "set_number": "42172",
           "title": "NIEUW LEGO TECHNIC McLaren P1 hypercar (42172)",
@@ -81053,6 +81152,25 @@
           "date_posted": "2026-12-15",
           "days_listed": 1,
           "seller_name": "Janco",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2467984550",
+          "set_number": "42172",
+          "title": "LEGO Technic McLaren P1 42172 – Compleet",
+          "price": 265.0,
+          "price_type": "bidding",
+          "current_bid": null,
+          "ask_price": 265.0,
+          "condition_category": "CIB",
+          "description": "Lego technic mclaren p1 (42172) – compleet met doos vraagprijs: € 265 te koop aangeboden: de indrukwekkende lego technic mclaren p1 (42172). Een prachtig gedetailleerd schaalmodel uit de exclusie",
+          "location": "Hazerswoude-Rijndijk",
+          "url": "https://link.marktplaats.nl/m2467984550",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b1e6c250-a41d-4967-b09f-22dbdce082a0?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-07",
+          "days_listed": 9,
+          "seller_name": "Tim",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -83786,7 +83904,7 @@
               "140-150": 1,
               "150-160": 1,
               "180-190": 1,
-              "230-240": 1
+              "220-230": 1
             },
             "disappeared_7d": 13,
             "total_disappeared": 123,
@@ -83912,8 +84030,8 @@
                 "price_type": "bidding"
               },
               {
-                "title": "Lego technic 42206 , 42166 en 77243  en div. motoren",
-                "price": 235.0,
+                "title": "Lego technic verzameling 42206 , 42166 en 77243  en diverse",
+                "price": 220.0,
                 "url": "https://link.marktplaats.nl/m2477111795",
                 "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/fb664f56-b3aa-4ca2-ac8a-8c15b2622930?rule=ecg_mp_eps$_82.jpg",
                 "is_reserved": false,
@@ -84040,12 +84158,12 @@
                 "is_reserved": false
               },
               {
-                "price": 235.0,
+                "price": 220.0,
                 "url": "https://link.marktplaats.nl/m2477111795",
                 "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/fb664f56-b3aa-4ca2-ac8a-8c15b2622930?rule=ecg_mp_eps$_82.jpg",
                 "seller_name": "Dekkers",
                 "price_type": "bidding",
-                "title": "Lego technic 42206 , 42166 en 77243  en div. motoren",
+                "title": "Lego technic verzameling 42206 , 42166 en 77243  en diverse",
                 "is_reserved": false
               }
             ]
@@ -85021,11 +85139,11 @@
         {
           "id": "m2477111795",
           "set_number": "42206",
-          "title": "Lego technic 42206 , 42166 en 77243  en div. motoren",
-          "price": 235.0,
+          "title": "Lego technic verzameling 42206 , 42166 en 77243  en diverse",
+          "price": 220.0,
           "price_type": "bidding",
           "current_bid": null,
-          "ask_price": 235.0,
+          "ask_price": 220.0,
           "condition_category": "CIB",
           "description": "Hierbij te koop aangeboden inclusief doos en boekjes alle sets op de foto samen in een loop ! Lego nummers -42206 red bull formule 1 auto groot -42166 mc laren buggy -77243 red bulle formule 1 auto kl",
           "location": "Beek en Donk",
@@ -86037,12 +86155,6 @@
               "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f169176f-79d2-4448-83e3-bfb97e6dce93?rule=ecg_mp_eps$_82.jpg"
             },
             {
-              "title": "LEGO Technic 42207 F1 Ferrari SF-24 - Collectors car wit...",
-              "price": 220.6,
-              "url": "https://link.marktplaats.nl/a1532868764",
-              "image_url": "https://admarkt-cdn.marktplaats.com/api/v1/icas-mp-pro-admarkt/images/48/48b1363e-bb27-4145-a87a-e234dd14237e?rule=eps_82.JPG"
-            },
-            {
               "title": "Lego Technic set 42207 Ferrari SF-24 F1 Car",
               "price": 229.95,
               "url": "https://link.marktplaats.nl/m2438769086",
@@ -86835,25 +86947,6 @@
           "is_reserved": false
         },
         {
-          "id": "m2473126043",
-          "set_number": "42207",
-          "title": "LEGO 42207 Formule 1 F1 Ferrari SF-24 [NIEUW] + certificaat",
-          "price": 140.0,
-          "price_type": "bidding",
-          "current_bid": null,
-          "ask_price": 140.0,
-          "condition_category": "NIB",
-          "description": "Hierbij bied ik aan: een ongeopende lego 42207 set. Het gaat om de f1 ferrari sf-24 auto. Inclusief uitgeprint certificaat (gedownload van de lego-site en uitgeprint). Kijk ook eens bij mijn andere ad",
-          "location": "Rotterdam",
-          "url": "https://link.marktplaats.nl/m2473126043",
-          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/267f4750-3d66-47c4-9401-8dc863ff1d3d?rule=ecg_mp_eps$_82.jpg",
-          "date_posted": "2026-12-03",
-          "days_listed": 13,
-          "seller_name": "Demi Roelandse",
-          "source": "marktplaats",
-          "is_reserved": false
-        },
-        {
           "id": "m2477289898",
           "set_number": "42207",
           "title": "Lego Technic 42207 Ferrari SF-24 F1 NIEUW",
@@ -86873,21 +86966,21 @@
           "is_reserved": false
         },
         {
-          "id": "a1532868764",
+          "id": "m2473126043",
           "set_number": "42207",
-          "title": "LEGO Technic 42207 F1 Ferrari SF-24 - Collectors car wit...",
-          "price": 220.6,
-          "price_type": "fixed",
+          "title": "LEGO 42207 Formule 1 F1 Ferrari SF-24 [NIEUW] + certificaat",
+          "price": 140.0,
+          "price_type": "bidding",
           "current_bid": null,
-          "ask_price": 220.6,
-          "condition_category": "unknown",
-          "description": "Lego42207",
-          "location": "",
-          "url": "https://link.marktplaats.nl/a1532868764",
-          "image_url": "https://admarkt-cdn.marktplaats.com/api/v1/icas-mp-pro-admarkt/images/48/48b1363e-bb27-4145-a87a-e234dd14237e?rule=eps_82.JPG",
-          "date_posted": "2026-11-23",
-          "days_listed": 23,
-          "seller_name": "Paloma Tech",
+          "ask_price": 140.0,
+          "condition_category": "NIB",
+          "description": "Hierbij bied ik aan: een ongeopende lego 42207 set. Het gaat om de f1 ferrari sf-24 auto. Inclusief uitgeprint certificaat (gedownload van de lego-site en uitgeprint). Kijk ook eens bij mijn andere ad",
+          "location": "Rotterdam",
+          "url": "https://link.marktplaats.nl/m2473126043",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/267f4750-3d66-47c4-9401-8dc863ff1d3d?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-12-03",
+          "days_listed": 13,
+          "seller_name": "Demi Roelandse",
           "source": "marktplaats",
           "is_reserved": false
         },
@@ -87040,6 +87133,25 @@
           "date_posted": "2026-11-30",
           "days_listed": 16,
           "seller_name": "Thijs*_*wessels",
+          "source": "marktplaats",
+          "is_reserved": false
+        },
+        {
+          "id": "m2470208461",
+          "set_number": "42207",
+          "title": "LEGO Technic Ferrari SF-24 F1 Raceauto (42207) - Nieuw",
+          "price": 130.0,
+          "price_type": "fixed",
+          "current_bid": null,
+          "ask_price": 130.0,
+          "condition_category": "NIB",
+          "description": "Prachtige nieuwe lego technic set van de ferrari sf-24 formule 1 auto (setnummer 42207). De doos is ongeopend en verkeert in uitstekende staat. Deze indrukwekkende set bestaat uit 1361 onderdelen en i",
+          "location": "Hengelo",
+          "url": "https://link.marktplaats.nl/m2470208461",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/10ea914e-dea8-4b87-9e8f-415f3c085c3b?rule=ecg_mp_eps$_82.jpg",
+          "date_posted": "2026-11-26",
+          "days_listed": 20,
+          "seller_name": "ebtwente",
           "source": "marktplaats",
           "is_reserved": false
         }
@@ -87200,6 +87312,17 @@
           "url": "https://link.marktplaats.nl/m2454833105"
         },
         {
+          "log_date": "2026-12-16",
+          "platform": "marktplaats",
+          "set_number": "42207",
+          "listing_id": "m2454833105",
+          "title": "Lego Technic Ferrari SF-24 F1 Car Wanddisplay",
+          "price": 10.0,
+          "details": "€10 < 20% of retail €230",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b1fce8ac-1e75-4f9b-b2c6-5d095093eb36?rule=ecg_mp_eps$_82.jpg",
+          "url": "https://link.marktplaats.nl/m2454833105"
+        },
+        {
           "log_date": "2026-12-09",
           "platform": "marktplaats",
           "set_number": "42207",
@@ -87354,6 +87477,17 @@
           "url": "https://link.marktplaats.nl/m2469333196"
         },
         {
+          "log_date": "2026-12-16",
+          "platform": "marktplaats",
+          "set_number": "42207",
+          "listing_id": "m2469333196",
+          "title": "2 x Lego instructies, 42206 en 42207",
+          "price": 12.5,
+          "details": "€12 < 20% of retail €230",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/cf21b9a3-4bfc-4693-b3e8-b2332079bc95?rule=ecg_mp_eps$_82.jpg",
+          "url": "https://link.marktplaats.nl/m2469333196"
+        },
+        {
           "log_date": "2026-12-09",
           "platform": "marktplaats",
           "set_number": "42207",
@@ -87487,6 +87621,17 @@
         },
         {
           "log_date": "2026-12-15",
+          "platform": "marktplaats",
+          "set_number": "42207",
+          "listing_id": "m2453607917",
+          "title": "LEGO Technic Ferrari SF-24 F1 Car Wall Display Nieuw",
+          "price": 15.0,
+          "details": "€15 < 20% of retail €230",
+          "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2e769bcd-35a8-4cc6-9742-ca95a8329c26?rule=ecg_mp_eps$_82.jpg",
+          "url": "https://link.marktplaats.nl/m2453607917"
+        },
+        {
+          "log_date": "2026-12-16",
           "platform": "marktplaats",
           "set_number": "42207",
           "listing_id": "m2453607917",
@@ -87525,7 +87670,7 @@
           "market_value": 109.0,
           "discount_pct": 31,
           "is_trader": false,
-          "seller_count": 3,
+          "seller_count": 4,
           "category": "steal"
         }
       ],
@@ -91166,19 +91311,19 @@
     }
   ],
   "rejection_summary_7d": {
-    "invalid_price": 5212,
-    "low_confidence": 4507,
-    "replica": 1541,
-    "wrong_set": 1316,
-    "wrong_theme": 1190,
-    "catawiki_seller": 835,
-    "incomplete": 651,
-    "accessory": 550,
-    "no_lego_mention": 425,
-    "price_too_low": 274,
-    "bundle": 17,
-    "price_too_high": 15
+    "invalid_price": 5584,
+    "low_confidence": 4972,
+    "replica": 1651,
+    "wrong_set": 1438,
+    "wrong_theme": 1278,
+    "catawiki_seller": 873,
+    "incomplete": 689,
+    "accessory": 587,
+    "no_lego_mention": 479,
+    "price_too_low": 294,
+    "bundle": 18,
+    "price_too_high": 16
   },
-  "total_sold_NIB": 2979,
-  "total_sold_CIB": 5794
+  "total_sold_NIB": 2980,
+  "total_sold_CIB": 5797
 }
