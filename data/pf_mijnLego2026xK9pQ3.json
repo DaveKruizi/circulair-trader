@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:15:59.260386",
+  "generated_at": "2026-12-16T16:26:47.050236",
   "positions": [
     {
       "id": 22,
@@ -70,11 +70,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-06-05 19:52:35",
       "set_name": "James Bond Aston Martin DB5",
-      "current_p50": 122.5,
-      "effective_price": 110.25,
-      "market_value": 110.25,
-      "unrealized_pnl": 52.36,
-      "unrealized_pnl_pct": 90.4,
+      "current_p50": 125.0,
+      "effective_price": 112.5,
+      "market_value": 112.5,
+      "unrealized_pnl": 54.61,
+      "unrealized_pnl_pct": 94.3,
       "invested": 57.89
     },
     {
@@ -222,11 +222,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-10 10:21:10",
       "set_name": "Ducati Panigale V4 S",
-      "current_p50": 140.0,
-      "effective_price": 126.0,
-      "market_value": 126.0,
-      "unrealized_pnl": 21.61,
-      "unrealized_pnl_pct": 20.7,
+      "current_p50": 137.5,
+      "effective_price": 123.75,
+      "market_value": 123.75,
+      "unrealized_pnl": 19.36,
+      "unrealized_pnl_pct": 18.5,
       "invested": 104.39
     },
     {
@@ -355,21 +355,21 @@
       "notes": "",
       "created_at": "2026-04-11 10:19:17",
       "set_name": "Porsche 911",
-      "current_p50": 98.5,
-      "effective_price": 88.65,
-      "market_value": 88.65,
-      "unrealized_pnl": 42.7,
-      "unrealized_pnl_pct": 92.9,
+      "current_p50": 97.5,
+      "effective_price": 87.75,
+      "market_value": 87.75,
+      "unrealized_pnl": 41.8,
+      "unrealized_pnl_pct": 91.0,
       "invested": 45.95
     }
   ],
   "summary": {
     "total_invested": 1979.11,
-    "total_market_value": 2604.1,
-    "unrealized_pnl": 624.99,
-    "unrealized_pnl_pct": 31.6,
+    "total_market_value": 2603.2,
+    "unrealized_pnl": 624.09,
+    "unrealized_pnl_pct": 31.5,
     "realized_pnl": 0.0,
-    "unrealized_pnl_12m": 624.99,
-    "unrealized_pnl_12m_pct": 31.6
+    "unrealized_pnl_12m": 624.09,
+    "unrealized_pnl_12m_pct": 31.5
   }
 }
