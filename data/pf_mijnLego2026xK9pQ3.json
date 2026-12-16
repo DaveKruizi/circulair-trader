@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:32:51.387155",
+  "generated_at": "2026-12-16T01:39:13.894472",
   "positions": [
     {
       "id": 22,
@@ -13,11 +13,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-06-07 09:18:53",
       "set_name": "MINI Cooper",
-      "current_p50": 129.75,
-      "effective_price": 116.78,
-      "market_value": 116.78,
-      "unrealized_pnl": 66.78,
-      "unrealized_pnl_pct": 133.6,
+      "current_p50": 132.25,
+      "effective_price": 119.03,
+      "market_value": 119.03,
+      "unrealized_pnl": 69.03,
+      "unrealized_pnl_pct": 138.1,
       "invested": 50.0
     },
     {
@@ -51,11 +51,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-06-05 19:52:00",
       "set_name": "Volkswagen T1 Camper Van",
-      "current_p50": 110.0,
-      "effective_price": 99.0,
-      "market_value": 99.0,
-      "unrealized_pnl": 40.01,
-      "unrealized_pnl_pct": 67.8,
+      "current_p50": 108.75,
+      "effective_price": 97.88,
+      "market_value": 97.88,
+      "unrealized_pnl": 38.89,
+      "unrealized_pnl_pct": 65.9,
       "invested": 58.99
     },
     {
@@ -70,11 +70,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-06-05 19:52:35",
       "set_name": "James Bond Aston Martin DB5",
-      "current_p50": 123.75,
-      "effective_price": 111.38,
-      "market_value": 111.38,
-      "unrealized_pnl": 53.49,
-      "unrealized_pnl_pct": 92.4,
+      "current_p50": 122.5,
+      "effective_price": 110.25,
+      "market_value": 110.25,
+      "unrealized_pnl": 52.36,
+      "unrealized_pnl_pct": 90.4,
       "invested": 57.89
     },
     {
