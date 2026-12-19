@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:08:49.287940",
+  "generated_at": "2026-12-19T20:32:39.892762",
   "positions": [
     {
       "id": 22,
@@ -51,11 +51,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-06-05 19:52:00",
       "set_name": "Volkswagen T1 Camper Van",
-      "current_p50": 108.75,
-      "effective_price": 97.88,
-      "market_value": 97.88,
-      "unrealized_pnl": 38.89,
-      "unrealized_pnl_pct": 65.9,
+      "current_p50": 110.0,
+      "effective_price": 99.0,
+      "market_value": 99.0,
+      "unrealized_pnl": 40.01,
+      "unrealized_pnl_pct": 67.8,
       "invested": 58.99
     },
     {
@@ -89,11 +89,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-20 07:32:40",
       "set_name": "Porsche 911",
-      "current_p50": 150.0,
-      "effective_price": 135.0,
-      "market_value": 135.0,
-      "unrealized_pnl": 28.61,
-      "unrealized_pnl_pct": 26.9,
+      "current_p50": 147.5,
+      "effective_price": 132.75,
+      "market_value": 132.75,
+      "unrealized_pnl": 26.36,
+      "unrealized_pnl_pct": 24.8,
       "invested": 106.39
     },
     {
@@ -203,11 +203,11 @@
       "notes": "Winkel",
       "created_at": "2026-04-10 10:20:17",
       "set_name": "Back to the Future Time Machine",
-      "current_p50": 171.22,
-      "effective_price": 154.1,
-      "market_value": 154.1,
-      "unrealized_pnl": -1.89,
-      "unrealized_pnl_pct": -1.2,
+      "current_p50": 169.97,
+      "effective_price": 152.97,
+      "market_value": 152.97,
+      "unrealized_pnl": -3.02,
+      "unrealized_pnl_pct": -1.9,
       "invested": 155.99
     },
     {
@@ -260,11 +260,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-10 10:17:15",
       "set_name": "Porsche 911",
-      "current_p50": 150.0,
-      "effective_price": 135.0,
-      "market_value": 135.0,
-      "unrealized_pnl": 48.11,
-      "unrealized_pnl_pct": 55.4,
+      "current_p50": 147.5,
+      "effective_price": 132.75,
+      "market_value": 132.75,
+      "unrealized_pnl": 45.86,
+      "unrealized_pnl_pct": 52.8,
       "invested": 86.89
     },
     {
@@ -279,11 +279,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-10 10:15:40",
       "set_name": "Porsche 911",
-      "current_p50": 150.0,
-      "effective_price": 135.0,
-      "market_value": 135.0,
-      "unrealized_pnl": 30.61,
-      "unrealized_pnl_pct": 29.3,
+      "current_p50": 147.5,
+      "effective_price": 132.75,
+      "market_value": 132.75,
+      "unrealized_pnl": 28.36,
+      "unrealized_pnl_pct": 27.2,
       "invested": 104.39
     },
     {
@@ -298,11 +298,11 @@
       "notes": "Winkel",
       "created_at": "2026-04-10 10:19:28",
       "set_name": "Lamborghini Countach 5000 QV",
-      "current_p50": 163.62,
-      "effective_price": 147.26,
-      "market_value": 147.26,
-      "unrealized_pnl": 12.27,
-      "unrealized_pnl_pct": 9.1,
+      "current_p50": 163.99,
+      "effective_price": 147.59,
+      "market_value": 147.59,
+      "unrealized_pnl": 12.6,
+      "unrealized_pnl_pct": 9.3,
       "invested": 134.99
     },
     {
@@ -317,11 +317,11 @@
       "notes": "Winkel",
       "created_at": "2026-04-10 10:19:51",
       "set_name": "Lamborghini Countach 5000 QV",
-      "current_p50": 163.62,
-      "effective_price": 147.26,
-      "market_value": 147.26,
-      "unrealized_pnl": 12.27,
-      "unrealized_pnl_pct": 9.1,
+      "current_p50": 163.99,
+      "effective_price": 147.59,
+      "market_value": 147.59,
+      "unrealized_pnl": 12.6,
+      "unrealized_pnl_pct": 9.3,
       "invested": 134.99
     },
     {
@@ -365,11 +365,11 @@
   ],
   "summary": {
     "total_invested": 1979.11,
-    "total_market_value": 2613.33,
-    "unrealized_pnl": 634.22,
-    "unrealized_pnl_pct": 32.0,
+    "total_market_value": 2607.23,
+    "unrealized_pnl": 628.12,
+    "unrealized_pnl_pct": 31.7,
     "realized_pnl": 0.0,
-    "unrealized_pnl_12m": 634.22,
-    "unrealized_pnl_12m_pct": 32.0
+    "unrealized_pnl_12m": 628.12,
+    "unrealized_pnl_12m_pct": 31.7
   }
 }
