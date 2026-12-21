@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:38:30.195791",
+  "generated_at": "2026-12-21T23:51:58.776703",
   "positions": [
     {
       "id": 22,
@@ -70,11 +70,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-06-05 19:52:35",
       "set_name": "James Bond Aston Martin DB5",
-      "current_p50": 133.75,
-      "effective_price": 120.38,
-      "market_value": 120.38,
-      "unrealized_pnl": 62.49,
-      "unrealized_pnl_pct": 107.9,
+      "current_p50": 125.0,
+      "effective_price": 112.5,
+      "market_value": 112.5,
+      "unrealized_pnl": 54.61,
+      "unrealized_pnl_pct": 94.3,
       "invested": 57.89
     },
     {
@@ -127,11 +127,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-16 12:25:50",
       "set_name": "Fiat 500 Blue",
-      "current_p50": 159.5,
-      "effective_price": 143.55,
-      "market_value": 143.55,
-      "unrealized_pnl": 16.66,
-      "unrealized_pnl_pct": 13.1,
+      "current_p50": 161.38,
+      "effective_price": 145.24,
+      "market_value": 145.24,
+      "unrealized_pnl": 18.35,
+      "unrealized_pnl_pct": 14.5,
       "invested": 126.89
     },
     {
@@ -203,11 +203,11 @@
       "notes": "Winkel",
       "created_at": "2026-04-10 10:20:17",
       "set_name": "Back to the Future Time Machine",
-      "current_p50": 169.97,
-      "effective_price": 152.97,
-      "market_value": 152.97,
-      "unrealized_pnl": -3.02,
-      "unrealized_pnl_pct": -1.9,
+      "current_p50": 171.22,
+      "effective_price": 154.1,
+      "market_value": 154.1,
+      "unrealized_pnl": -1.89,
+      "unrealized_pnl_pct": -1.2,
       "invested": 155.99
     },
     {
@@ -241,11 +241,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-10 10:21:42",
       "set_name": "Volkswagen Beetle",
-      "current_p50": 158.5,
-      "effective_price": 142.65,
-      "market_value": 142.65,
-      "unrealized_pnl": 43.26,
-      "unrealized_pnl_pct": 43.5,
+      "current_p50": 157.25,
+      "effective_price": 141.53,
+      "market_value": 141.53,
+      "unrealized_pnl": 42.14,
+      "unrealized_pnl_pct": 42.4,
       "invested": 99.39
     },
     {
@@ -298,11 +298,11 @@
       "notes": "Winkel",
       "created_at": "2026-04-10 10:19:28",
       "set_name": "Lamborghini Countach 5000 QV",
-      "current_p50": 163.62,
-      "effective_price": 147.26,
-      "market_value": 147.26,
-      "unrealized_pnl": 12.27,
-      "unrealized_pnl_pct": 9.1,
+      "current_p50": 163.5,
+      "effective_price": 147.15,
+      "market_value": 147.15,
+      "unrealized_pnl": 12.16,
+      "unrealized_pnl_pct": 9.0,
       "invested": 134.99
     },
     {
@@ -317,11 +317,11 @@
       "notes": "Winkel",
       "created_at": "2026-04-10 10:19:51",
       "set_name": "Lamborghini Countach 5000 QV",
-      "current_p50": 163.62,
-      "effective_price": 147.26,
-      "market_value": 147.26,
-      "unrealized_pnl": 12.27,
-      "unrealized_pnl_pct": 9.1,
+      "current_p50": 163.5,
+      "effective_price": 147.15,
+      "market_value": 147.15,
+      "unrealized_pnl": 12.16,
+      "unrealized_pnl_pct": 9.0,
       "invested": 134.99
     },
     {
@@ -336,11 +336,11 @@
       "notes": "Winkel",
       "created_at": "2026-04-10 12:21:32",
       "set_name": "Shelby Cobra 427 S/C",
-      "current_p50": 142.47,
-      "effective_price": 128.22,
-      "market_value": 128.22,
-      "unrealized_pnl": 8.23,
-      "unrealized_pnl_pct": 6.9,
+      "current_p50": 138.74,
+      "effective_price": 124.87,
+      "market_value": 124.87,
+      "unrealized_pnl": 4.88,
+      "unrealized_pnl_pct": 4.1,
       "invested": 119.99
     },
     {
@@ -365,11 +365,11 @@
   ],
   "summary": {
     "total_invested": 1979.11,
-    "total_market_value": 2629.05,
-    "unrealized_pnl": 649.94,
-    "unrealized_pnl_pct": 32.8,
+    "total_market_value": 2619.3,
+    "unrealized_pnl": 640.19,
+    "unrealized_pnl_pct": 32.3,
     "realized_pnl": 0.0,
-    "unrealized_pnl_12m": 649.94,
-    "unrealized_pnl_12m_pct": 32.8
+    "unrealized_pnl_12m": 640.19,
+    "unrealized_pnl_12m_pct": 32.3
   }
 }
