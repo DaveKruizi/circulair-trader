@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:48:04.289963",
+  "generated_at": "2026-12-23T22:09:12.826883",
   "positions": [
     {
       "id": 22,
@@ -32,11 +32,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-06-07 09:41:44",
       "set_name": "Ferrari F40",
-      "current_p50": 199.25,
-      "effective_price": 179.33,
-      "market_value": 179.33,
-      "unrealized_pnl": 79.33,
-      "unrealized_pnl_pct": 79.3,
+      "current_p50": 210.5,
+      "effective_price": 189.45,
+      "market_value": 189.45,
+      "unrealized_pnl": 89.45,
+      "unrealized_pnl_pct": 89.4,
       "invested": 100.0
     },
     {
@@ -70,11 +70,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-06-05 19:52:35",
       "set_name": "James Bond Aston Martin DB5",
-      "current_p50": 125.0,
-      "effective_price": 112.5,
-      "market_value": 112.5,
-      "unrealized_pnl": 54.61,
-      "unrealized_pnl_pct": 94.3,
+      "current_p50": 122.5,
+      "effective_price": 110.25,
+      "market_value": 110.25,
+      "unrealized_pnl": 52.36,
+      "unrealized_pnl_pct": 90.4,
       "invested": 57.89
     },
     {
@@ -184,11 +184,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-12 18:23:59",
       "set_name": "Volkswagen T2 Camper Van",
-      "current_p50": 142.5,
-      "effective_price": 128.25,
-      "market_value": 128.25,
-      "unrealized_pnl": 48.86,
-      "unrealized_pnl_pct": 61.5,
+      "current_p50": 140.0,
+      "effective_price": 126.0,
+      "market_value": 126.0,
+      "unrealized_pnl": 46.61,
+      "unrealized_pnl_pct": 58.7,
       "invested": 79.39
     },
     {
@@ -336,11 +336,11 @@
       "notes": "Winkel",
       "created_at": "2026-04-10 12:21:32",
       "set_name": "Shelby Cobra 427 S/C",
-      "current_p50": 138.74,
-      "effective_price": 124.87,
-      "market_value": 124.87,
-      "unrealized_pnl": 4.88,
-      "unrealized_pnl_pct": 4.1,
+      "current_p50": 142.47,
+      "effective_price": 128.22,
+      "market_value": 128.22,
+      "unrealized_pnl": 8.23,
+      "unrealized_pnl_pct": 6.9,
       "invested": 119.99
     },
     {
@@ -365,11 +365,11 @@
   ],
   "summary": {
     "total_invested": 1979.11,
-    "total_market_value": 2618.17,
-    "unrealized_pnl": 639.06,
-    "unrealized_pnl_pct": 32.3,
+    "total_market_value": 2627.14,
+    "unrealized_pnl": 648.03,
+    "unrealized_pnl_pct": 32.7,
     "realized_pnl": 0.0,
-    "unrealized_pnl_12m": 639.06,
-    "unrealized_pnl_12m_pct": 32.3
+    "unrealized_pnl_12m": 648.03,
+    "unrealized_pnl_12m_pct": 32.7
   }
 }
