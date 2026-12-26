@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:10:08.283194",
+  "generated_at": "2026-12-26T12:04:13.491713",
   "positions": [
     {
       "id": 22,
@@ -32,11 +32,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-06-07 09:41:44",
       "set_name": "Ferrari F40",
-      "current_p50": 210.5,
-      "effective_price": 189.45,
-      "market_value": 189.45,
-      "unrealized_pnl": 89.45,
-      "unrealized_pnl_pct": 89.4,
+      "current_p50": 213.0,
+      "effective_price": 191.7,
+      "market_value": 191.7,
+      "unrealized_pnl": 91.7,
+      "unrealized_pnl_pct": 91.7,
       "invested": 100.0
     },
     {
@@ -127,11 +127,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-16 12:25:50",
       "set_name": "Fiat 500 Blue",
-      "current_p50": 161.38,
-      "effective_price": 145.24,
-      "market_value": 145.24,
-      "unrealized_pnl": 18.35,
-      "unrealized_pnl_pct": 14.5,
+      "current_p50": 163.25,
+      "effective_price": 146.93,
+      "market_value": 146.93,
+      "unrealized_pnl": 20.04,
+      "unrealized_pnl_pct": 15.8,
       "invested": 126.89
     },
     {
@@ -355,21 +355,21 @@
       "notes": "",
       "created_at": "2026-04-11 10:19:17",
       "set_name": "Porsche 911",
-      "current_p50": 102.5,
-      "effective_price": 92.25,
-      "market_value": 92.25,
-      "unrealized_pnl": 46.3,
-      "unrealized_pnl_pct": 100.8,
+      "current_p50": 105.0,
+      "effective_price": 94.5,
+      "market_value": 94.5,
+      "unrealized_pnl": 48.55,
+      "unrealized_pnl_pct": 105.7,
       "invested": 45.95
     }
   ],
   "summary": {
     "total_invested": 1979.11,
-    "total_market_value": 2620.39,
-    "unrealized_pnl": 641.28,
-    "unrealized_pnl_pct": 32.4,
+    "total_market_value": 2626.58,
+    "unrealized_pnl": 647.47,
+    "unrealized_pnl_pct": 32.7,
     "realized_pnl": 0.0,
-    "unrealized_pnl_12m": 641.28,
-    "unrealized_pnl_12m_pct": 32.4
+    "unrealized_pnl_12m": 647.47,
+    "unrealized_pnl_12m_pct": 32.7
   }
 }
