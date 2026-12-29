@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:19:59.408155",
+  "generated_at": "2026-12-29T14:02:57.982188",
   "positions": [
     {
       "id": 22,
@@ -51,11 +51,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-06-05 19:52:00",
       "set_name": "Volkswagen T1 Camper Van",
-      "current_p50": 110.0,
-      "effective_price": 99.0,
-      "market_value": 99.0,
-      "unrealized_pnl": 40.01,
-      "unrealized_pnl_pct": 67.8,
+      "current_p50": 102.5,
+      "effective_price": 92.25,
+      "market_value": 92.25,
+      "unrealized_pnl": 33.26,
+      "unrealized_pnl_pct": 56.4,
       "invested": 58.99
     },
     {
@@ -108,11 +108,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-16 12:25:20",
       "set_name": "Dom's Dodge Charger",
-      "current_p50": 133.75,
-      "effective_price": 120.38,
-      "market_value": 120.38,
-      "unrealized_pnl": 20.99,
-      "unrealized_pnl_pct": 21.1,
+      "current_p50": 130.0,
+      "effective_price": 117.0,
+      "market_value": 117.0,
+      "unrealized_pnl": 17.61,
+      "unrealized_pnl_pct": 17.7,
       "invested": 99.39
     },
     {
@@ -241,11 +241,11 @@
       "notes": "Marktplaats",
       "created_at": "2026-04-10 10:21:42",
       "set_name": "Volkswagen Beetle",
-      "current_p50": 159.75,
-      "effective_price": 143.78,
-      "market_value": 143.78,
-      "unrealized_pnl": 44.39,
-      "unrealized_pnl_pct": 44.7,
+      "current_p50": 161.0,
+      "effective_price": 144.9,
+      "market_value": 144.9,
+      "unrealized_pnl": 45.51,
+      "unrealized_pnl_pct": 45.8,
       "invested": 99.39
     },
     {
@@ -365,11 +365,11 @@
   ],
   "summary": {
     "total_invested": 1979.11,
-    "total_market_value": 2638.28,
-    "unrealized_pnl": 659.17,
-    "unrealized_pnl_pct": 33.3,
+    "total_market_value": 2629.27,
+    "unrealized_pnl": 650.16,
+    "unrealized_pnl_pct": 32.9,
     "realized_pnl": 0.0,
-    "unrealized_pnl_12m": 659.17,
-    "unrealized_pnl_12m_pct": 33.3
+    "unrealized_pnl_12m": 650.16,
+    "unrealized_pnl_12m_pct": 32.9
   }
 }
